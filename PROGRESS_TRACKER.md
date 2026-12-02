@@ -9,13 +9,13 @@ Status values: Not started, In progress, Done, Partial, Behind, Rest day.
 
 | Item | Value |
 |---|---|
-| Today's programme day | 2 (Done, 24 Nov 2026) |
-| Next exact task | Day 3: supply chain block on inventory KPIs (turnover, days of inventory, availability, accuracy) (DAILY_STUDY_PLAN.md, Day 3) |
-| Study days completed | 2 of 78 |
-| Hours completed | 9.0 of 351 |
-| Days behind plan | 0 |
-| Last commit | feat: add day 2 stock_status function and practice scripts |
-| Open errors | None |
+| Today's programme day | 3 (Done, 2 Dec 2026) |
+| Next exact task | Day 4: supply chain block on demand patterns, then Python functions taught in the seven-step style (DAILY_STUDY_PLAN.md, Day 4) |
+| Study days completed | 3 of 78 |
+| Hours completed | 13.5 of 351 |
+| Days behind plan | 7 (Day 3 was planned for 25 Nov 2026, finished 2 Dec 2026) |
+| Last commit | feat: add day 3 csv stock value and days of cover script |
+| Open errors | None in project code. The claude-mem plugin's background worker is unreachable and repeats a hook warning; unrelated to this project |
 
 ## Daily status
 
@@ -23,7 +23,7 @@ Status values: Not started, In progress, Done, Partial, Behind, Rest day.
 |---|---|---|---|---|---|
 | 1 | Mon 23 Nov 2026 | 1 | Done | 27d8a58 | Repo live; MIT licence; venv; gh installed |
 | 2 | Tue 24 Nov 2026 | 1 | Done | 021a9ed + feat commit | stock_status 6/6 PASS; 10 problems done |
-| 3 | Wed 25 Nov 2026 | 1 | Not started | | |
+| 3 | Wed 25 Nov 2026 | 1 | Done (1 to 2 Dec 2026) | day 3 feat commit | Stock value 9111.40 EUR matches hand check; teaching style changed mid-day |
 | 4 | Thu 26 Nov 2026 | 1 | Not started | | |
 | 5 | Fri 27 Nov 2026 | 1 | Not started | | |
 | 6 | Sat 28 Nov 2026 | 1 | Not started | | |
@@ -150,9 +150,34 @@ Status values: Not started, In progress, Done, Partial, Behind, Rest day.
 | DEL-32 | Demo video (3 to 5 minutes) | Day 89 | Not started | | |
 | DEL-33 | CV text, LinkedIn text, interview presentation | Day 90 | Not started | | |
 
+## Certificates
+
+Windows and links: DAILY_STUDY_PLAN.md, "Certificate checkpoints".
+
+| Certificate | Claim by | Status | Date earned | Certificate link |
+|---|---|---|---|---|
+| Kaggle: Python | Day 9 | Not started | | |
+| Kaggle: Pandas | Day 20 | Not started | | |
+| Kaggle: Intro to SQL | Day 25 | Not started | | |
+| Microsoft Learn: Power BI learning paths | Day 27 | Not started | | |
+| Anthropic Academy: AI Fluency | Day 69 | Not started | | |
+| Anthropic Academy: Building with the Claude API | Day 76 | Not started | | |
+| Optional: Microsoft PL-300 | Learner's choice | Not decided | | |
+
 ## Session log
 
 Copy this block for each session. Newest on top.
+
+### Day 3, 1 to 2 Dec 2026
+- Topics studied: inventory turnover (BR-10), days of inventory (BR-11), the ratio aggregation trap, availability (in-stock rate, demand-weighted, line fill, order fill), stock record accuracy and the netting trap, phantom inventory, the turnover-availability diagnostic grid, days of cover and excess (BR-13); Python lists, zero-based indexing, `len()`, `for` over a list, running totals, dictionaries, `import`, `with open`, `csv.DictReader`, `int()` and `float()`, guarding a division.
+- Exercises completed: six concept questions answered correctly (index, loop variable, running total, dictionary key, row count, int vs float); the `NO DEMAND` question answered correctly; hand check of the first three SKUs (1,839.50 EUR) matched the script.
+- Code developed (files): data/sample/day03_stock_sample.csv, scripts/practice/day03_stock_value.py, docs/lessons/day-03.md.
+- Tests run and result: no test suite yet (starts Day 8). Script run 2 Dec 2026: 20 rows printed, total stock value 9,111.40 EUR, hand check matched on the sampled rows.
+- Problems encountered and fixes: the first Day 3 attempt was too dense and was abandoned, and the technical block was restarted from lists (see DECISIONS_LOG if recorded); the two files from that attempt (scripts/practice/day03_lists_dicts.py, day03_read_csv.py) use functions that had not been taught and are left uncommitted; `avg_daily_demand` of 0 for SKU0016 and SKU0017 would have raised ZeroDivisionError and stopped the script at row 16, fixed with an `if demand > 0:` guard that reports NO DEMAND; the claude-mem plugin worker was unreachable and repeated a hook warning throughout the session (an attempt to restart it was blocked pending the learner's permission).
+- Git commits (hash and message): feat: add day 3 csv stock value and days of cover script.
+- Knowledge gaps: SKU codes written with the wrong number of digits (see table).
+- Next exact task: Day 4 — demand patterns, then Python functions in the seven-step style.
+- Time spent (minutes): about 270 across two sessions.
 
 ### Day 2, 24 Nov 2026 (started evening of 23 Nov)
 - Topics studied: SKU, on hand, on order, reserved, available, inventory position, lead time, service level; reserved > on hand as a data-quality signal; censored demand after stockouts; Python variables, int/float, if/elif/else, for loops, positional vs keyword arguments.
@@ -196,6 +221,7 @@ Copy this block for each session. Newest on top.
 | 24 Nov 2026 | Did not know which argument each number in `stock_status(200, 50, 0, 100)` matched | Explained positional vs keyword arguments and `help()` | 24 Nov 2026 |
 | 24 Nov 2026 | Multi-line scripts feel like hard-to-remember algorithms | Four-pattern reading method (Store, Decide, Repeat, Running total); read the print line first; one predict-then-run reading exercise each day | |
 | 24 Nov 2026 | Exact boundary (`<=`) missed when predicting by hand | Check the "at" case in every prediction | |
+| 2 Dec 2026 | SKU code written as SKU00016 instead of SKU0016 | Copy identifiers from the file, never from memory; a wrong key raises KeyError or silently skips the SKU | |
 
 ## Problems and fixes
 
@@ -203,6 +229,8 @@ Copy this block for each session. Newest on top.
 |---|---|---|---|
 | 23 Nov 2026 | SyntaxError in day02_conditions.py | Lesson text pasted into the .py file | Kept only code and comments |
 | 24 Nov 2026 | IndentationError: unexpected indent; loop total showed 0 | Spaces at the `>>>` prompt; the loop never ran | Run multi-line code from a file, not the shell |
+| 1 Dec 2026 | Day 3 lesson too dense; one programme day was taking several real days | Long technical paragraphs and too many concepts per response | Teaching style changed: simple Egyptian Arabic in session, one concept per response, seven-step sequence, wait for an answer; repository content stays in English |
+| 2 Dec 2026 | ZeroDivisionError risk on days of cover | `avg_daily_demand` is 0 for SKU0016 and SKU0017 | Guard the division with `if demand > 0:` and report NO DEMAND, which is also the correct business answer for dead stock |
 
 ## Weekly assessments
 

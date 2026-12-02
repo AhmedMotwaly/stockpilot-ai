@@ -102,3 +102,12 @@ what changes.
 
 45 minutes daily outside study: applications and German. Update the CV on Days 28, 42, 56, 70 and 90 with completed
 deliverables only.
+
+## 8. Certificates
+
+List a certificate on the CV and LinkedIn only after it is earned (PROGRESS_TRACKER.md, "Certificates").
+Put free course certificates under "Training", not "Certifications". Only an exam-based credential such as
+Microsoft PL-300 belongs under "Certifications".
+
+Weight with employers, from strongest: working project you can demo; live SQL and Excel test; PL-300;
+free course certificates (Kaggle, Microsoft Learn badges, Anthropic Academy).

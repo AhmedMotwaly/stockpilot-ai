@@ -1,0 +1,21 @@
+sku_id,product_name,category,branch_id,on_hand_units,unit_cost,avg_daily_demand
+SKU0001,Glass storage jar 1L,Kitchen,BR03,400,2.40,8
+SKU0002,Stainless steel pan 24cm,Kitchen,BR03,35,14.50,1.5
+SKU0003,Kitchen towel set,Kitchen,BR03,120,3.10,6
+SKU0004,Phone case universal,Electronics accessories,BR03,900,1.80,3
+SKU0005,USB-C cable 1m,Electronics accessories,BR03,260,2.25,12
+SKU0006,Wireless earbuds,Electronics accessories,BR03,18,22.00,2
+SKU0007,Power bank 10000mAh,Electronics accessories,BR03,40,11.75,0.5
+SKU0008,Cushion cover,Home,BR03,75,4.20,1
+SKU0009,LED desk lamp,Home,BR03,22,9.80,0.8
+SKU0010,Scented candle,Home,BR03,150,2.95,5
+SKU0011,Hand cream 75ml,Personal care,BR03,210,1.65,9
+SKU0012,Electric toothbrush,Personal care,BR03,12,18.40,0.6
+SKU0013,Shampoo 400ml,Personal care,BR03,0,2.10,7
+SKU0014,A4 notebook,Stationery,BR03,300,0.85,10
+SKU0015,Gel pen pack,Stationery,BR03,180,1.20,4
+SKU0016,Desk organiser,Stationery,BR03,45,6.30,0
+SKU0017,Kids puzzle 100pc,Toys,BR03,25,6.00,0
+SKU0018,Building blocks set,Toys,BR03,60,12.90,2.5
+SKU0019,Plush bear,Toys,BR03,95,5.40,0.5
+SKU0020,Card game,Toys,BR03,140,3.35,3

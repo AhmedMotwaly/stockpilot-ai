@@ -14,6 +14,9 @@ operations, a beginner in software development, on Windows 11 with Windows Power
 1. PROGRESS_TRACKER.md: "Current position" and the next exact task.
 2. DAILY_STUDY_PLAN.md: the entry for that day.
 3. DAILY_LESSON_TEMPLATE.md: the lesson structure.
+4. DAILY_STUDY_PLAN.md, "Certificate checkpoints": if today falls in a certificate window, tell the learner which
+   course module to do inside the technical block. On a claim-by day, check the certificate is earned and record
+   it in PROGRESS_TRACKER.md, "Certificates".
 
 The plan is DAILY_STUDY_PLAN.md. The record is PROGRESS_TRACKER.md. Do not redesign the programme.
 Changes go through DECISIONS_LOG.md with a reason, and only after the learner approves.

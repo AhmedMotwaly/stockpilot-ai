@@ -11,6 +11,23 @@ German and job applications: 45 minutes daily, outside this plan.
 **Rule for slips:** if a day is not finished, the next day starts with the unfinished task. If you fall more than
 two study days behind, apply the cut order in [RISKS_AND_RECOVERY.md](RISKS_AND_RECOVERY.md).
 
+## Certificate checkpoints
+
+Free certificates that match the technical topics. No extra hours: on these days, use part of the 75-minute
+technical block for the course modules. Finish each course by its claim-by day and record it in PROGRESS_TRACKER.md.
+
+| Certificate | Link | Window | Claim by | Note |
+|---|---|---|---|---|
+| Kaggle: Python | https://www.kaggle.com/learn/python | Days 2 to 9 | Day 9 | Free certificate |
+| Kaggle: Pandas | https://www.kaggle.com/learn/pandas | Days 15 to 20 | Day 20 | Free certificate |
+| Kaggle: Intro to SQL | https://www.kaggle.com/learn/intro-to-sql | Days 17 to 25 | Day 25 | Free certificate. Uses BigQuery; syntax is close to SQLite |
+| Microsoft Learn: Power BI learning paths | https://learn.microsoft.com/en-us/training/paths/prepare-data-power-bi | Days 22 to 27 | Day 27 | Free badges, not a certification |
+| Anthropic Academy: AI Fluency | https://www.anthropic.com/learn | Days 64 to 69 | Day 69 | Free; certificate listed on completion |
+| Anthropic Academy: Building with the Claude API | https://anthropic.skilljar.com/claude-with-the-anthropic-api/287803 | Days 64 to 76 | Day 76 | Free; certificate listed on completion. Do the lessons; skip any step that needs a paid API key (D-022) |
+| Optional: Microsoft PL-300 Power BI Data Analyst Associate | https://learn.microsoft.com/en-gb/certifications/exams/pl-300 | After Day 27 | Your choice | Paid exam, about US$165 (unofficial 2024 figure). Above the 50 EUR budget. Check the official price for Egypt first |
+
+Before the first certificate: set your Kaggle and Microsoft display name to **Ahmad Motwaly**, the same name as the CV.
+
 ## Week 1 (Days 1 to 7)
 
 ### Day 1, Mon 23 Nov 2026 (Phase 1)
