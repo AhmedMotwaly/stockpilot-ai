@@ -14,7 +14,7 @@ Status values: Not started, In progress, Done, Partial, Behind, Rest day.
 | Study days completed | 3 of 78 |
 | Hours completed | 13.5 of 351 |
 | Days behind plan | 7 (Day 3 was planned for 25 Nov 2026, finished 2 Dec 2026) |
-| Last commit | feat: add day 3 csv stock value and days of cover script |
+| Last commit | 7550430 feat: add day 3 stock value script and certificate checkpoints |
 | Open errors | None in project code. The claude-mem plugin's background worker is unreachable and repeats a hook warning; unrelated to this project |
 
 ## Daily status
@@ -23,7 +23,7 @@ Status values: Not started, In progress, Done, Partial, Behind, Rest day.
 |---|---|---|---|---|---|
 | 1 | Mon 23 Nov 2026 | 1 | Done | 27d8a58 | Repo live; MIT licence; venv; gh installed |
 | 2 | Tue 24 Nov 2026 | 1 | Done | 021a9ed + feat commit | stock_status 6/6 PASS; 10 problems done |
-| 3 | Wed 25 Nov 2026 | 1 | Done (1 to 2 Dec 2026) | day 3 feat commit | Stock value 9111.40 EUR matches hand check; teaching style changed mid-day |
+| 3 | Wed 25 Nov 2026 | 1 | Done (1 to 2 Dec 2026) | 7550430 | Stock value 9111.40 EUR matches hand check; teaching style changed mid-day |
 | 4 | Thu 26 Nov 2026 | 1 | Not started | | |
 | 5 | Fri 27 Nov 2026 | 1 | Not started | | |
 | 6 | Sat 28 Nov 2026 | 1 | Not started | | |
@@ -174,7 +174,7 @@ Copy this block for each session. Newest on top.
 - Code developed (files): data/sample/day03_stock_sample.csv, scripts/practice/day03_stock_value.py, docs/lessons/day-03.md.
 - Tests run and result: no test suite yet (starts Day 8). Script run 2 Dec 2026: 20 rows printed, total stock value 9,111.40 EUR, hand check matched on the sampled rows.
 - Problems encountered and fixes: the first Day 3 attempt was too dense and was abandoned, and the technical block was restarted from lists (see DECISIONS_LOG if recorded); the two files from that attempt (scripts/practice/day03_lists_dicts.py, day03_read_csv.py) use functions that had not been taught and are left uncommitted; `avg_daily_demand` of 0 for SKU0016 and SKU0017 would have raised ZeroDivisionError and stopped the script at row 16, fixed with an `if demand > 0:` guard that reports NO DEMAND; the claude-mem plugin worker was unreachable and repeated a hook warning throughout the session (an attempt to restart it was blocked pending the learner's permission).
-- Git commits (hash and message): feat: add day 3 csv stock value and days of cover script.
+- Git commits (hash and message): 7550430 feat: add day 3 stock value script and certificate checkpoints.
 - Knowledge gaps: SKU codes written with the wrong number of digits (see table).
 - Next exact task: Day 4 — demand patterns, then Python functions in the seven-step style.
 - Time spent (minutes): about 270 across two sessions.
