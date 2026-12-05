@@ -10,7 +10,7 @@ Status values: Not started, In progress, Done, Partial, Behind, Rest day.
 | Item | Value |
 |---|---|
 | Today's programme day | 4 (Done, 5 Dec 2026) |
-| Next exact task | Day 5: supply chain block on the flow from supplier to warehouse to store, then SQL basics on SQLite (DAILY_STUDY_PLAN.md, Day 5). Kaggle Python lessons 5 to 7 before Day 9 |
+| Next exact task | First: re-teach pandas from Excel equivalents (DataFrame = sheet, read_csv = open, head, isna = ISBLANK, duplicated, to_numeric = Convert to Number) with easy-to-hard questions, using scripts/profile_stock.py as the worked example. Then Day 5: supply chain block on the flow from supplier to warehouse to store, then SQL basics on SQLite (DAILY_STUDY_PLAN.md, Day 5). Kaggle Python lessons 5 to 7 before Day 9 |
 | Study days completed | 4 of 78 |
 | Hours completed | 18 of 351 |
 | Days behind plan | 9 (Day 4 was planned for 26 Nov 2026, finished 5 Dec 2026; it took three sessions) |
