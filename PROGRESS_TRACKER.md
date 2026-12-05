@@ -149,6 +149,7 @@ Status values: Not started, In progress, Done, Partial, Behind, Rest day.
 | DEL-31 | Power BI documentation and screenshots; Project 3 final | Day 88 | Not started | | |
 | DEL-32 | Demo video (3 to 5 minutes) | Day 89 | Not started | | |
 | DEL-33 | CV text, LinkedIn text, interview presentation | Day 90 | Not started | | |
+| DEL-34 | Personal portfolio website on GitHub Pages | Day 90 | Not started | | Added by D-031 |
 
 ## Certificates
 

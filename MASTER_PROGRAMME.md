@@ -176,6 +176,7 @@ qualify anyone for senior planning or AI engineering roles on its own.
 - DEL-31 Power BI documentation and screenshots; Project 3 final (Day 88)
 - DEL-32 Demo video (3 to 5 minutes) (Day 89)
 - DEL-33 CV text, LinkedIn text, interview presentation (Day 90)
+- DEL-34 Personal portfolio website on GitHub Pages (Day 90, D-031)
 
 **Assessment criteria:** README, diagram, data dictionary, formulas, test and evaluation report, screenshots, 3 to 5 minute video, CV and LinkedIn text, 10-minute presentation.
 

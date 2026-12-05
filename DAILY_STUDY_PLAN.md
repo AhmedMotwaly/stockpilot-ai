@@ -1190,6 +1190,6 @@ No study. Optional: catch up on unfinished tasks or update PROGRESS_TRACKER.md.
 | Exercises and documentation | 30 | Saturday SQL and Excel practice inside this block: mock SQL and Excel interview task |
 | Review and GitHub | 30 | Run tests, commit, push, update PROGRESS_TRACKER.md |
 
-- **Deliverable:** DEL-33
-- **Completion criteria:** Final portfolio checklist complete
+- **Deliverable:** DEL-33 and DEL-34 (portfolio website, D-031)
+- **Completion criteria:** Final portfolio checklist complete; the portfolio website is live and linked from the CV and LinkedIn
 - **Depends on:** Days 85 to 89
