@@ -173,9 +173,9 @@ Copy this block for each session. Newest on top.
 - Exercises completed: Block 1 question sets; seven failure points discussed from practice; exceptions and pandas checks; break-the-file exercise (zero cost caught, wrong quantity passed as an Accuracy error).
 - Code developed (files): scripts/profile_stock.py, tests/test_profile_stock.py, data/sample/day04_planted_problems.csv, data/sample/day04_bad_count.csv, data/sample/day04_missing_cost.csv, scripts/practice/day04_exceptions.py, day04_pandas_intro.py, day04_pandas_info.py, day04_info_missing.py, docs/lessons/day-04.md; requirements.txt pinned; D-030 in DECISIONS_LOG.md and the Language section of CLAUDE.md.
 - Tests run and result: pytest 7 passed (5 Dec 2026). Profiler: 5 report lines for 4 planted problems (the duplicate is shown on both lines); 0 on the clean Day 3 file; a missing file is handled.
-- Problems encountered and fixes: pandas not installed in .venv (installed 3.1.2, pytest 9.2.0); ModuleNotFoundError in a new window because .venv was not active; too many syntax-tracing questions caused frustration, so questions now target business meaning and output reading.
+- Problems encountered and fixes: pandas not installed in .venv (installed 3.1.2, pytest 9.2.0); ModuleNotFoundError in a new window because .venv was not active; pandas did not click after read_csv, head and info; to be re-taught from an Excel anchor. The easy-to-hard question sets worked and stay.
 - Git commits (hash and message): feat: add day 4 profiling script with planted-problem tests (see git log).
-- Knowledge gaps: Validity vs Accuracy (open); reading info() Non-null count (improving).
+- Knowledge gaps: pandas overall (open, learner says not understood); Validity vs Accuracy (open); reading info() Non-null count (improving).
 - Next exact task: Day 5 - supplier to warehouse to store flow, then SQL basics on SQLite.
 - Time spent (minutes): about 420 across three sessions.
 
@@ -245,7 +245,7 @@ Copy this block for each session. Newest on top.
 | 1 Dec 2026 | Day 3 lesson too dense; one programme day was taking several real days | Long technical paragraphs and too many concepts per response | Teaching style changed: simple Egyptian Arabic in session, one concept per response, seven-step sequence, wait for an answer; repository content stays in English |
 | 2 Dec 2026 | ZeroDivisionError risk on days of cover | `avg_daily_demand` is 0 for SKU0016 and SKU0017 | Guard the division with `if demand > 0:` and report NO DEMAND, which is also the correct business answer for dead stock |
 | 5 Dec 2026 | ModuleNotFoundError: No module named 'pandas' | New PowerShell window without .venv active | Run .\.venv\Scripts\Activate.ps1 first in every new window |
-| 5 Dec 2026 | Learner frustrated by question drills on pandas syntax | Questions traced code line by line, which does not fit a learner who does not write Python | Keep question sets, aimed at business meaning, output reading and supply chain judgement |
+| 5 Dec 2026 | pandas not understood after the Day 4 lessons | Jumped from Python basics to pandas without showing what pandas is; no anchor in Excel | Re-teach pandas from Excel equivalents, keeping easy-to-hard question sets |
 
 ## Weekly assessments
 

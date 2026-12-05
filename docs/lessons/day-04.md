@@ -1,8 +1,8 @@
 # Day 4, 3 to 5 Dec 2026: Master data, data quality, exceptions, first pandas steps, profiling script
 
 Day 4 ran over three sessions. The supply chain block went deep, using Ahmad's own experience from a
-previous retail employer. The technical block was slowed by too many syntax-tracing questions and was
-then refocused on the build (see section 12). All numbers are simulated.
+previous retail employer. The technical block covered exceptions and first pandas steps, then moved to the build; pandas itself did not
+click yet and will be re-taught (see section 12). All numbers are simulated.
 
 ## 1. Learning objectives
 - Tell master data, transaction data and state apart, and explain why one master error multiplies.
@@ -184,8 +184,8 @@ reorder and excess (system below shelf). Both lines were restored afterwards.
 - info(): reading Non-null count needed a second example.
 - Validity vs Accuracy: still the main open weak spot; use the three-question test in order.
 
-Teaching note: question sets stay, but they test what the code does for the business, how to read the
-output, and supply chain judgement, not line-by-line syntax tracing. Ahmad does not write Python by hand.
+Teaching note: the easy-to-hard question sets help Ahmad think and stay in place. Open gap: pandas as a whole is not yet understood;
+re-teach it from Excel equivalents (a DataFrame is a sheet, a column is a column, isna is ISBLANK).
 
 ## 13. Git commit instructions
 
