@@ -1,5 +1,5 @@
-# Initial dependencies for Phase 1 (Days 1 to 14).
-# Versions are pinned on Day 1 after installation. Add others when their phase begins.
-pandas
-numpy
-pytest
+# Dependencies for Phase 1 (Days 1 to 14).
+# Versions pinned on Day 4 (5 Dec 2026) after installation. Add others when their phase begins.
+pandas==3.1.2
+numpy==2.4.6
+pytest==9.2.0

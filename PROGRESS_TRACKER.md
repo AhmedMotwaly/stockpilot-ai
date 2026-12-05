@@ -9,11 +9,11 @@ Status values: Not started, In progress, Done, Partial, Behind, Rest day.
 
 | Item | Value |
 |---|---|
-| Today's programme day | 3 (Done, 2 Dec 2026) |
-| Next exact task | Day 4: supply chain block on demand patterns, then Python functions taught in the seven-step style (DAILY_STUDY_PLAN.md, Day 4) |
-| Study days completed | 3 of 78 |
-| Hours completed | 13.5 of 351 |
-| Days behind plan | 7 (Day 3 was planned for 25 Nov 2026, finished 2 Dec 2026) |
+| Today's programme day | 4 (Done, 5 Dec 2026) |
+| Next exact task | Day 5: supply chain block on the flow from supplier to warehouse to store, then SQL basics on SQLite (DAILY_STUDY_PLAN.md, Day 5). Kaggle Python lessons 5 to 7 before Day 9 |
+| Study days completed | 4 of 78 |
+| Hours completed | 18 of 351 |
+| Days behind plan | 9 (Day 4 was planned for 26 Nov 2026, finished 5 Dec 2026; it took three sessions) |
 | Last commit | 7550430 feat: add day 3 stock value script and certificate checkpoints |
 | Open errors | None in project code. The claude-mem plugin's background worker is unreachable and repeats a hook warning; unrelated to this project |
 
@@ -24,7 +24,7 @@ Status values: Not started, In progress, Done, Partial, Behind, Rest day.
 | 1 | Mon 23 Nov 2026 | 1 | Done | 27d8a58 | Repo live; MIT licence; venv; gh installed |
 | 2 | Tue 24 Nov 2026 | 1 | Done | 021a9ed + feat commit | stock_status 6/6 PASS; 10 problems done |
 | 3 | Wed 25 Nov 2026 | 1 | Done (1 to 2 Dec 2026) | 7550430 | Stock value 9111.40 EUR matches hand check; teaching style changed mid-day |
-| 4 | Thu 26 Nov 2026 | 1 | Not started | | |
+| 4 | Thu 26 Nov 2026 | 1 | Done (3 to 5 Dec 2026) | see Day 4 log | Profiling script finds 4 of 4 planted problems; 7 tests pass |
 | 5 | Fri 27 Nov 2026 | 1 | Not started | | |
 | 6 | Sat 28 Nov 2026 | 1 | Not started | | |
 | 7 | Sun 29 Nov 2026 | Rest | Rest day | | |
@@ -156,7 +156,7 @@ Windows and links: DAILY_STUDY_PLAN.md, "Certificate checkpoints".
 
 | Certificate | Claim by | Status | Date earned | Certificate link |
 |---|---|---|---|---|
-| Kaggle: Python | Day 9 | Not started | | |
+| Kaggle: Python | Day 9 | In progress (4 of 7 lessons, 5 Dec 2026) | | |
 | Kaggle: Pandas | Day 20 | Not started | | |
 | Kaggle: Intro to SQL | Day 25 | Not started | | |
 | Microsoft Learn: Power BI learning paths | Day 27 | Not started | | |
@@ -167,6 +167,17 @@ Windows and links: DAILY_STUDY_PLAN.md, "Certificate checkpoints".
 ## Session log
 
 Copy this block for each session. Newest on top.
+
+### Day 4, 3 to 5 Dec 2026
+- Topics studied: master vs transaction vs state; unit of measure and pack size; receiving controls (tolerance, ASN, three-way match, data owner); six data quality dimensions and the three-question test; cause vs symptom; error direction; placeholder values; error vs warning, report and never delete; preventive vs detective controls; netting at three levels (count value, branch transfers, stock buckets) and checking at the lowest grain; incentives behind data errors; Python exceptions (try/except, common types); pandas read_csv, head, info, dtypes; JSON.
+- Exercises completed: Block 1 question sets; seven failure points discussed from practice; exceptions and pandas checks; break-the-file exercise (zero cost caught, wrong quantity passed as an Accuracy error).
+- Code developed (files): scripts/profile_stock.py, tests/test_profile_stock.py, data/sample/day04_planted_problems.csv, data/sample/day04_bad_count.csv, data/sample/day04_missing_cost.csv, scripts/practice/day04_exceptions.py, day04_pandas_intro.py, day04_pandas_info.py, day04_info_missing.py, docs/lessons/day-04.md; requirements.txt pinned; D-030 in DECISIONS_LOG.md and the Language section of CLAUDE.md.
+- Tests run and result: pytest 7 passed (5 Dec 2026). Profiler: 5 report lines for 4 planted problems (the duplicate is shown on both lines); 0 on the clean Day 3 file; a missing file is handled.
+- Problems encountered and fixes: pandas not installed in .venv (installed 3.1.2, pytest 9.2.0); ModuleNotFoundError in a new window because .venv was not active; too many syntax-tracing questions caused frustration, so questions now target business meaning and output reading.
+- Git commits (hash and message): feat: add day 4 profiling script with planted-problem tests (see git log).
+- Knowledge gaps: Validity vs Accuracy (open); reading info() Non-null count (improving).
+- Next exact task: Day 5 - supplier to warehouse to store flow, then SQL basics on SQLite.
+- Time spent (minutes): about 420 across three sessions.
 
 ### Day 3, 1 to 2 Dec 2026
 - Topics studied: inventory turnover (BR-10), days of inventory (BR-11), the ratio aggregation trap, availability (in-stock rate, demand-weighted, line fill, order fill), stock record accuracy and the netting trap, phantom inventory, the turnover-availability diagnostic grid, days of cover and excess (BR-13); Python lists, zero-based indexing, `len()`, `for` over a list, running totals, dictionaries, `import`, `with open`, `csv.DictReader`, `int()` and `float()`, guarding a division.
@@ -222,6 +233,8 @@ Copy this block for each session. Newest on top.
 | 24 Nov 2026 | Multi-line scripts feel like hard-to-remember algorithms | Four-pattern reading method (Store, Decide, Repeat, Running total); read the print line first; one predict-then-run reading exercise each day | |
 | 24 Nov 2026 | Exact boundary (`<=`) missed when predicting by hand | Check the "at" case in every prediction | |
 | 2 Dec 2026 | SKU code written as SKU00016 instead of SKU0016 | Copy identifiers from the file, never from memory; a wrong key raises KeyError or silently skips the SKU | |
+| 5 Dec 2026 | Validity vs Accuracy labels mixed (Validity used as the default answer) | Three questions in order: empty? visibly wrong from the desk? differs from reality? | |
+| 5 Dec 2026 | Reading info(): Non-null count vs row count | Compare the two numbers; met again in the Kaggle Pandas course (Days 15 to 20) | |
 
 ## Problems and fixes
 
@@ -231,6 +244,8 @@ Copy this block for each session. Newest on top.
 | 24 Nov 2026 | IndentationError: unexpected indent; loop total showed 0 | Spaces at the `>>>` prompt; the loop never ran | Run multi-line code from a file, not the shell |
 | 1 Dec 2026 | Day 3 lesson too dense; one programme day was taking several real days | Long technical paragraphs and too many concepts per response | Teaching style changed: simple Egyptian Arabic in session, one concept per response, seven-step sequence, wait for an answer; repository content stays in English |
 | 2 Dec 2026 | ZeroDivisionError risk on days of cover | `avg_daily_demand` is 0 for SKU0016 and SKU0017 | Guard the division with `if demand > 0:` and report NO DEMAND, which is also the correct business answer for dead stock |
+| 5 Dec 2026 | ModuleNotFoundError: No module named 'pandas' | New PowerShell window without .venv active | Run .\.venv\Scripts\Activate.ps1 first in every new window |
+| 5 Dec 2026 | Learner frustrated by question drills on pandas syntax | Questions traced code line by line, which does not fit a learner who does not write Python | Keep question sets, aimed at business meaning, output reading and supply chain judgement |
 
 ## Weekly assessments
 
