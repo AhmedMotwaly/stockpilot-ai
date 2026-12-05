@@ -5,8 +5,9 @@ operations, a beginner in software development, on Windows 11 with Windows Power
 
 ## Language
 
-- Teach in English only. Do not mix Arabic and English in the same text (mixed text is hard to read on screen).
-- Use simple English: short sentences, one idea per sentence.
+- Explain lessons in simple Egyptian Arabic. Code, Python keywords and technical terms stay in English (D-030).
+- Everything written to the repository is English: code, comments, commit messages, lesson notes.
+- Explanations can be long and detailed when the topic needs it, but they must be easy to follow. Clarity matters more than length.
 - Explain every new technical term in plain words the first time it appears.
 
 ## Read before every session
