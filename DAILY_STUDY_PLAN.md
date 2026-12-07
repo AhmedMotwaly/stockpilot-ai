@@ -304,7 +304,7 @@ No study. Optional: catch up on unfinished tasks or update PROGRESS_TRACKER.md.
 
 | Block | Minutes | Task |
 |---|---|---|
-| Supply chain | 45 | When Excel is the right tool and when it is not |
+| Supply chain | 45 | Omnichannel fulfilment: ship-from-store, click and collect, stock allocation between online and stores, oversell risk (D-032) |
 | Technical | 75 | Excel Power Query: import, clean, merge |
 | Build | 90 | Load the generated CSV files in Power Query |
 | Exercises and documentation | 30 | Document each Power Query step |
@@ -332,7 +332,7 @@ No study. Optional: catch up on unfinished tasks or update PROGRESS_TRACKER.md.
 
 | Block | Minutes | Task |
 |---|---|---|
-| Supply chain | 45 | Turnover and days of inventory in business use |
+| Supply chain | 45 | Supply chain finance: cash-to-cash cycle, working capital, inventory carrying cost breakdown; worked example on the BR03 sample (D-032) |
 | Technical | 75 | DAX measure basics |
 | Build | 90 | Measures: inventory value, turnover, days of inventory; SQL queries 6 to 10 |
 | Exercises and documentation | 30 | Compare each measure with the Python KPI |
@@ -346,7 +346,7 @@ No study. Optional: catch up on unfinished tasks or update PROGRESS_TRACKER.md.
 
 | Block | Minutes | Task |
 |---|---|---|
-| Supply chain | 45 | Availability, accuracy and supplier delivery KPIs |
+| Supply chain | 45 | Warehouse operations and KPIs: receiving, dock-to-stock, put-away, slotting, picking methods (piece, batch, zone, wave), pick accuracy, lines per hour; WMS, TMS and RFID (reference: Richards, Warehouse Management) (D-032, D-033) |
 | Technical | 75 | DAX filter context and CALCULATE |
 | Build | 90 | Measures: availability, accuracy, on-time delivery, lead time; SQL queries 11 to 15 |
 | Exercises and documentation | 30 | Write one note per measure |
@@ -782,7 +782,7 @@ No study. Optional: catch up on unfinished tasks or update PROGRESS_TRACKER.md.
 
 | Block | Minutes | Task |
 |---|---|---|
-| Supply chain | 45 | Dashboard design for planners |
+| Supply chain | 45 | Distribution requirements planning (DRP) and multi-echelon inventory: how WH01 plans for the stores' needs; store orders as warehouse demand (D-032) |
 | Technical | 75 | Plotly in Streamlit |
 | Build | 90 | Inventory dashboard page |
 | Exercises and documentation | 30 | Compare 3 KPIs with Power BI |
@@ -796,7 +796,7 @@ No study. Optional: catch up on unfinished tasks or update PROGRESS_TRACKER.md.
 
 | Block | Minutes | Task |
 |---|---|---|
-| Supply chain | 45 | Planning review meeting inputs |
+| Supply chain | 45 | Sales and operations planning (S&OP): the monthly cycle (demand review, supply review, pre-S&OP, executive meeting); planning review meeting inputs (D-032) |
 | Technical | 75 | SQLite access layer |
 | Build | 90 | Load uploaded data into the database |
 | Exercises and documentation | 30 | Run the app from a fresh clone |
@@ -844,7 +844,7 @@ No study. Optional: catch up on unfinished tasks or update PROGRESS_TRACKER.md.
 
 | Block | Minutes | Task |
 |---|---|---|
-| Supply chain | 45 | What a weekly supply briefing contains |
+| Supply chain | 45 | Optimisation: linear programming with Excel Solver; the transport problem from warehouse to stores at least cost (D-033) |
 | Technical | 75 | LLM basics, APIs, authentication, environment variables |
 | Build | 90 | Provider interface and .env handling |
 | Exercises and documentation | 30 | Explain where the API key lives and why |
@@ -872,7 +872,7 @@ No study. Optional: catch up on unfinished tasks or update PROGRESS_TRACKER.md.
 
 | Block | Minutes | Task |
 |---|---|---|
-| Supply chain | 45 | Evidence-based reporting |
+| Supply chain | 45 | Distribution network design: central warehouse vs direct-to-store, cross-docking, centralisation and safety stock; sustainability trade-offs (reference: Rushton, The Handbook of Logistics and Distribution Management) (D-032, D-033) |
 | Technical | 75 | Designing evidence records |
 | Build | 90 | Evidence record model (see PROJECT_ARCHITECTURE.md section 7) |
 | Exercises and documentation | 30 | Link three briefing numbers to their evidence records |
@@ -900,7 +900,7 @@ No study. Optional: catch up on unfinished tasks or update PROGRESS_TRACKER.md.
 
 | Block | Minutes | Task |
 |---|---|---|
-| Supply chain | 45 | Briefing quality criteria |
+| Supply chain | 45 | Bullwhip effect: why order variability grows upstream; causes and remedies; play the MIT Beer Distribution Game (D-032) |
 | Technical | 75 | Claim checking: unsupported, altered and fabricated numbers |
 | Build | 90 | Claim checker and tests |
 | Exercises and documentation | 30 | Write one test per claim type |
@@ -1128,7 +1128,7 @@ No study. Optional: catch up on unfinished tasks or update PROGRESS_TRACKER.md.
 
 | Block | Minutes | Task |
 |---|---|---|
-| Supply chain | 45 | Formulas and data in documentation |
+| Supply chain | 45 | Lean, Six Sigma and the Theory of Constraints: the wastes, value stream mapping, DMAIC, bottlenecks (reference: Goldratt, The Goal; Myerson, Lean Supply Chain and Logistics Management) (D-032) |
 | Technical | 75 | Checking documentation against code |
 | Build | 90 | Final data dictionary and formula checks |
 | Exercises and documentation | 30 | Spot-check 5 formulas against the code |
@@ -1142,7 +1142,7 @@ No study. Optional: catch up on unfinished tasks or update PROGRESS_TRACKER.md.
 
 | Block | Minutes | Task |
 |---|---|---|
-| Supply chain | 45 | Evidence and limits in reporting |
+| Supply chain | 45 | Supplier strategy: Kraljic matrix, supplier segmentation, when to outsource to a 3PL; negotiation basics (BATNA) (D-032, D-033) |
 | Technical | 75 | Writing a test report |
 | Build | 90 | Fill TESTING_AND_EVALUATION.md results with real numbers |
 | Exercises and documentation | 30 | List known failures honestly |
@@ -1156,7 +1156,7 @@ No study. Optional: catch up on unfinished tasks or update PROGRESS_TRACKER.md.
 
 | Block | Minutes | Task |
 |---|---|---|
-| Supply chain | 45 | Presenting KPIs to managers |
+| Supply chain | 45 | Project management: scope, Gantt chart, critical path, risk register, Agile and Scrum; case: this 90-day programme (D-033) |
 | Technical | 75 | Screenshots and dashboard documentation |
 | Build | 90 | Power BI documentation and screenshots; finish Project 3 |
 | Exercises and documentation | 30 | Explain each DAX measure in one sentence |
