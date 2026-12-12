@@ -616,7 +616,7 @@ No study. Optional: catch up on unfinished tasks or update PROGRESS_TRACKER.md.
 
 | Block | Minutes | Task |
 |---|---|---|
-| Supply chain | 45 | Exponential smoothing |
+| Supply chain | 45 | Exponential smoothing; Holt's method for trend (review: learner's MSc, Operations and Information Management, Unit 2) (D-034) |
 | Technical | 75 | Recursive calculation; parameter search on training data only |
 | Build | 90 | Exponential smoothing with alpha search |
 | Exercises and documentation | 30 | Hand-calculate a 4-period example |
@@ -872,7 +872,7 @@ No study. Optional: catch up on unfinished tasks or update PROGRESS_TRACKER.md.
 
 | Block | Minutes | Task |
 |---|---|---|
-| Supply chain | 45 | Distribution network design: central warehouse vs direct-to-store, cross-docking, centralisation and safety stock; sustainability trade-offs (reference: Rushton, The Handbook of Logistics and Distribution Management) (D-032, D-033) |
+| Supply chain | 45 | Distribution network design: central warehouse vs direct-to-store, cross-docking, centralisation and safety stock; sustainability trade-offs; centre of gravity method for warehouse location (review: learner's MSc, Operations and Information Management, Unit 3) (reference: Rushton, The Handbook of Logistics and Distribution Management) (D-032, D-033, D-034) |
 | Technical | 75 | Designing evidence records |
 | Build | 90 | Evidence record model (see PROJECT_ARCHITECTURE.md section 7) |
 | Exercises and documentation | 30 | Link three briefing numbers to their evidence records |
@@ -1080,7 +1080,7 @@ No study. Optional: catch up on unfinished tasks or update PROGRESS_TRACKER.md.
 
 | Block | Minutes | Task |
 |---|---|---|
-| Supply chain | 45 | KPIs for judging AI support |
+| Supply chain | 45 | KPIs for judging AI support; planner decision biases when approving proposals (anchoring, overconfidence, automation bias) (review: learner's MSc, Operations and Information Management, Unit 7) (D-034) |
 | Technical | 75 | Evaluation runner |
 | Build | 90 | Evaluation cases EV-21 to EV-40 and the runner |
 | Exercises and documentation | 30 | Run all 40 cases in mock mode |
