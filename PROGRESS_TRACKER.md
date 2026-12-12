@@ -9,12 +9,12 @@ Status values: Not started, In progress, Done, Partial, Behind, Rest day.
 
 | Item | Value |
 |---|---|
-| Today's programme day | 4 (Done, 5 Dec 2026) |
-| Next exact task | First: re-teach pandas from Excel equivalents (DataFrame = sheet, read_csv = open, head, isna = ISBLANK, duplicated, to_numeric = Convert to Number) with easy-to-hard questions, using scripts/profile_stock.py as the worked example. Then Day 5: supply chain block on the flow from supplier to warehouse to store, then SQL basics on SQLite (DAILY_STUDY_PLAN.md, Day 5). Kaggle Python lessons 5 to 7 before Day 9 |
-| Study days completed | 4 of 78 |
-| Hours completed | 18 of 351 |
-| Days behind plan | 9 (Day 4 was planned for 26 Nov 2026, finished 5 Dec 2026; it took three sessions) |
-| Last commit | 7550430 feat: add day 3 stock value script and certificate checkpoints |
+| Today's programme day | 5 (Done, 12 Dec 2026) |
+| Next exact task | Day 6: supply chain block on what a good dataset needs (keys, dates, relationships), then Git branches and reading a data dictionary, then review DATA_DICTIONARY.md and start generator v1 (products, branches, suppliers). Review the schedule lag after Day 6. Kaggle Python lessons 5 to 7 before Day 9 |
+| Study days completed | 5 of 78 |
+| Hours completed | 22.5 of 351 (planned hours of the completed days) |
+| Days behind plan | 15 (Day 5 was planned for 27 Nov 2026, finished 12 Dec 2026; it took several sessions) |
+| Last commit | feat: add day 5 sqlite load script and first queries (see git log) |
 | Open errors | None in project code. The claude-mem plugin's background worker is unreachable and repeats a hook warning; unrelated to this project |
 
 ## Daily status
@@ -25,7 +25,7 @@ Status values: Not started, In progress, Done, Partial, Behind, Rest day.
 | 2 | Tue 24 Nov 2026 | 1 | Done | 021a9ed + feat commit | stock_status 6/6 PASS; 10 problems done |
 | 3 | Wed 25 Nov 2026 | 1 | Done (1 to 2 Dec 2026) | 7550430 | Stock value 9111.40 EUR matches hand check; teaching style changed mid-day |
 | 4 | Thu 26 Nov 2026 | 1 | Done (3 to 5 Dec 2026) | see Day 4 log | Profiling script finds 4 of 4 planted problems; 7 tests pass |
-| 5 | Fri 27 Nov 2026 | 1 | Not started | | |
+| 5 | Fri 27 Nov 2026 | 1 | Done (7 to 12 Dec 2026) | see Day 5 log | Load script loads 20 of 20 rows; 8 queries give the expected row counts; 11 tests pass |
 | 6 | Sat 28 Nov 2026 | 1 | Not started | | |
 | 7 | Sun 29 Nov 2026 | Rest | Rest day | | |
 | 8 | Mon 30 Nov 2026 | 1 | Not started | | |
@@ -169,6 +169,17 @@ Windows and links: DAILY_STUDY_PLAN.md, "Certificate checkpoints".
 
 Copy this block for each session. Newest on top.
 
+### Day 5, 7 to 12 Dec 2026
+- Topics studied: supplier to warehouse to store flow; movement ledger; two rows per transfer, in-transit stock and open transfers; master vs transaction data; SQL: SELECT, FROM, WHERE, AND, SUM, COUNT, AS, ORDER BY, DESC, CREATE TABLE, INSERT, DROP TABLE, NULL vs 0; roles of Python, pandas, SQL and SQLite; original file vs database copy; days of cover, excess units, stock value, net quantity vs net value variance.
+- Exercises completed: five SQL questions on the movement ledger (5 of 5); eight queries on stock_snapshot.
+- Code developed (files): scripts/load_stock_to_sqlite.py, tests/test_load_stock.py, database/queries/day05_first_queries.sql, database/practice/day05_ledger_setup.sql, docs/lessons/day-05.md; D-034 in DECISIONS_LOG.md and DAILY_STUDY_PLAN.md.
+- Tests run and result: pytest 11 passed (12 Dec 2026). Load script: 20 of 20 rows on the clean file; the planted file is refused on an empty unit_cost and saves no rows.
+- Problems encountered and fixes: the first explanation of DROP TABLE had too many ideas at once (redone with one idea, then shown by deleting the database and loading it again); unclear Arabic wording caused a COUNT/SUM mix-up and a wrong sort column (tasks are now written in English first).
+- Git commits (hash and message): feat: add day 5 sqlite load script and first queries (see git log).
+- Knowledge gaps: condition on the wrong column in WHERE (open); exact text values in quotes (open); reading pandas code (improving).
+- Next exact task: Day 6, what a good dataset needs, then Git branches and generator v1.
+- Time spent (minutes): not recorded exactly (several sessions).
+
 ### Day 4, 3 to 5 Dec 2026
 - Topics studied: master vs transaction vs state; unit of measure and pack size; receiving controls (tolerance, ASN, three-way match, data owner); six data quality dimensions and the three-question test; cause vs symptom; error direction; placeholder values; error vs warning, report and never delete; preventive vs detective controls; netting at three levels (count value, branch transfers, stock buckets) and checking at the lowest grain; incentives behind data errors; Python exceptions (try/except, common types); pandas read_csv, head, info, dtypes; JSON.
 - Exercises completed: Block 1 question sets; seven failure points discussed from practice; exceptions and pandas checks; break-the-file exercise (zero cost caught, wrong quantity passed as an Accuracy error).
@@ -236,6 +247,7 @@ Copy this block for each session. Newest on top.
 | 2 Dec 2026 | SKU code written as SKU00016 instead of SKU0016 | Copy identifiers from the file, never from memory; a wrong key raises KeyError or silently skips the SKU | |
 | 5 Dec 2026 | Validity vs Accuracy labels mixed (Validity used as the default answer) | Three questions in order: empty? visibly wrong from the desk? differs from reality? | |
 | 5 Dec 2026 | Reading info(): Non-null count vs row count | Compare the two numbers; met again in the Kaggle Pandas course (Days 15 to 20) | |
+| 12 Dec 2026 | SQL condition on the wrong column, or text that does not match exactly (`Personal_care`) | Before running: name the column the question is about; copy text values from the data | |
 
 ## Problems and fixes
 
