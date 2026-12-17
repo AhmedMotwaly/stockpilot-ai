@@ -168,6 +168,33 @@ Absolute errors 10, 10, 5, 10 (sum 35). MAE = 8.75. WAPE = 0.0854. Bias = -0.012
 
 **Python:** `src/analytics/suppliers.py` on_time_rate (Day 51).
 
+## BR-18 Supplier fill rate
+
+**Formula:** fill rate = received quantity / ordered quantity, over the purchase order lines of the period. Measures
+how much of each order the supplier delivers, next to BR-17, which measures when.
+
+**Example:** 2,280 units received of 2,400 ordered. Fill rate 0.95.
+
+**Python:** `src/analytics/suppliers.py` fill_rate (Day 51). Added by D-037.
+
+## BR-19 GMROI
+
+**Formula:** GMROI (gross margin return on inventory investment) = gross profit for the period / average inventory
+value at cost. Gross profit = revenue - cost of goods sold (COGS).
+
+**Example:** gross profit 12,000 EUR in a year, average inventory at cost 4,000 EUR. GMROI 3.0: each euro held in
+stock earned 3 euros of gross profit.
+
+**Python:** `src/analytics/kpis.py` gmroi (Day 24). Added by D-037.
+
+## BR-20 Sell-through rate
+
+**Formula:** sell-through = units sold in the period / (units on hand at the start + units received in the period).
+
+**Example:** 100 on hand at the start, 200 received, 240 sold. Sell-through 240 / 300 = 0.80.
+
+**Python:** `src/analytics/kpis.py` sell_through (Day 24). Added by D-037.
+
 ## Rule changes
 
 Any change to a threshold or formula is recorded in [DECISIONS_LOG.md](DECISIONS_LOG.md) with the reason.

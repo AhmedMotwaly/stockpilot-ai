@@ -26,7 +26,7 @@ technical block for the course modules. Finish each course by its claim-by day a
 | Anthropic Academy: Building with the Claude API | https://anthropic.skilljar.com/claude-with-the-anthropic-api/287803 | Days 64 to 76 | Day 76 | Free; certificate listed on completion. Do the lessons; skip any step that needs a paid API key (D-022) |
 | Optional: Microsoft PL-300 Power BI Data Analyst Associate | https://learn.microsoft.com/en-gb/certifications/exams/pl-300 | After Day 27 | Your choice | Paid exam, about US$165 (unofficial 2024 figure). Above the 50 EUR budget. Check the official price for Egypt first |
 
-Before the first certificate: set your Kaggle and Microsoft display name to **Ahmad Motwaly**, the same name as the CV.
+Before the first certificate: set your Kaggle and Microsoft display name to **Ahmed Motwaly**, the same name as the CV and passport.
 
 ## Week 1 (Days 1 to 7)
 
@@ -258,7 +258,7 @@ No study. Optional: catch up on unfinished tasks or update PROGRESS_TRACKER.md.
 |---|---|---|
 | Supply chain | 45 | Procure to pay: purchase order, receipt, invoice |
 | Technical | 75 | SQL JOINs |
-| Build | 90 | Generator v2 part 1: purchase_orders and purchase_order_lines |
+| Build | 90 | Generator v2 part 1: purchase_orders (with freight_cost and duty_cost) and purchase_order_lines; product_suppliers (primary and backup supplier); supplier_price_breaks (D-037) |
 | Exercises and documentation | 30 | Three JOIN questions on the new tables |
 | Review and GitHub | 30 | Run tests, commit, push, update PROGRESS_TRACKER.md |
 
@@ -272,7 +272,7 @@ No study. Optional: catch up on unfinished tasks or update PROGRESS_TRACKER.md.
 |---|---|---|
 | Supply chain | 45 | Supplier lead time and on-time delivery |
 | Technical | 75 | SQL CASE and subqueries |
-| Build | 90 | Generator v2 part 2: goods_receipts, supplier_lead_times, planning_parameters, warehouse_activity |
+| Build | 90 | Generator v2 part 2: goods_receipts, supplier_invoices (three-way match), cost and price history, supplier_lead_times, planning_parameters, warehouse_activity (D-037) |
 | Exercises and documentation | 30 | Write a CASE query that labels late receipts |
 | Review and GitHub | 30 | Run tests, commit, push, update PROGRESS_TRACKER.md |
 
@@ -332,9 +332,9 @@ No study. Optional: catch up on unfinished tasks or update PROGRESS_TRACKER.md.
 
 | Block | Minutes | Task |
 |---|---|---|
-| Supply chain | 45 | Supply chain finance: cash-to-cash cycle, working capital, inventory carrying cost breakdown; worked example on the BR03 sample (D-032) |
+| Supply chain | 45 | Supply chain finance: cash-to-cash cycle, working capital, inventory carrying cost breakdown; worked example on the BR03 sample (D-032). Retail profit terms (revenue, COGS, gross and net margin, markup, break-even, GMROI, sell-through) and investor terms explained only (valuation, equity, royalty deal, burn rate, runway, CAC, LTV, EBITDA, run rate) (D-037) |
 | Technical | 75 | DAX measure basics |
-| Build | 90 | Measures: inventory value, turnover, days of inventory; SQL queries 6 to 10 |
+| Build | 90 | Measures: inventory value, turnover, days of inventory, gross margin, GMROI, sell-through; SQL queries 6 to 10 |
 | Exercises and documentation | 30 | Compare each measure with the Python KPI |
 | Review and GitHub | 30 | Run tests, commit, push, update PROGRESS_TRACKER.md |
 
