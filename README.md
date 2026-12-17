@@ -142,4 +142,4 @@ python -m pytest
 ## Licence and author
 
 Licence: to be chosen on Day 1 (MIT proposed, see DECISIONS_LOG.md).
-Author: Ahmad Motwaly.
+Author: Ahmed Motwaly.
