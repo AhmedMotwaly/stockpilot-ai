@@ -9,8 +9,8 @@ Status values: Not started, In progress, Done, Partial, Behind, Rest day.
 
 | Item | Value |
 |---|---|
-| Today's programme day | 5 (Done, 12 Dec 2026) |
-| Next exact task | Day 6: supply chain block on what a good dataset needs (keys, dates, relationships), then Git branches and reading a data dictionary, then review DATA_DICTIONARY.md and start generator v1 (products, branches, suppliers). Review the schedule lag after Day 6. Kaggle Python lessons 5 to 7 before Day 9 |
+| Today's programme day | 6 (In progress, 13 to 17 Dec 2026) |
+| Next exact task | Day 6 exercises: 5 SQL questions and one Excel pivot on the sample CSV, then the baseline skills quiz (DEL-03, levels into SKILLS_MATRIX.md). Then the review block and the lag review |
 | Study days completed | 5 of 78 |
 | Hours completed | 22.5 of 351 (planned hours of the completed days) |
 | Days behind plan | 15 (Day 5 was planned for 27 Nov 2026, finished 12 Dec 2026; it took several sessions) |
@@ -26,7 +26,7 @@ Status values: Not started, In progress, Done, Partial, Behind, Rest day.
 | 3 | Wed 25 Nov 2026 | 1 | Done (1 to 2 Dec 2026) | 7550430 | Stock value 9111.40 EUR matches hand check; teaching style changed mid-day |
 | 4 | Thu 26 Nov 2026 | 1 | Done (3 to 5 Dec 2026) | see Day 4 log | Profiling script finds 4 of 4 planted problems; 7 tests pass |
 | 5 | Fri 27 Nov 2026 | 1 | Done (7 to 12 Dec 2026) | see Day 5 log | Load script loads 20 of 20 rows; 8 queries give the expected row counts; 11 tests pass |
-| 6 | Sat 28 Nov 2026 | 1 | Not started | | |
+| 6 | Sat 28 Nov 2026 | 1 | In progress (13 to 17 Dec 2026) | | Supply chain, technical and build blocks done. Dictionary review gave 13 questions (Q-01 to Q-13), D-035 to D-037. Generator v1 writes 4 master files (5,000 SKUs) and passes all rules; 20 tests pass. Exercises and quiz remain |
 | 7 | Sun 29 Nov 2026 | Rest | Rest day | | |
 | 8 | Mon 30 Nov 2026 | 1 | Not started | | |
 | 9 | Tue 1 Dec 2026 | 1 | Not started | | |
@@ -117,10 +117,10 @@ Status values: Not started, In progress, Done, Partial, Behind, Rest day.
 | ID | Deliverable | Due | Status | Evidence (file or link) | Notes |
 |---|---|---|---|---|---|
 | DEL-01 | Repository and workspace pushed to GitHub | Day 1 | Done | https://github.com/AhmedMotwaly/stockpilot-ai (commit 27d8a58) | |
-| DEL-02 | Data dictionary reviewed, questions logged | Day 6 | Not started | | |
+| DEL-02 | Data dictionary reviewed, questions logged | Day 6 | Done (17 Dec 2026) | DATA_DICTIONARY.md section 8 | 13 learner questions, 12 answered, 1 deferred to v2 |
 | DEL-03 | Baseline skills assessment recorded | Day 6 | Not started | | |
 | DEL-04 | Validation and cleaning scripts for the v1 files | Day 12 | Not started | | |
-| DEL-05 | Synthetic data generator v1 (six files) with tests | Day 13 | Not started | | |
+| DEL-05 | Synthetic data generator v1 (six files) with tests | Day 13 | In progress (master files done, 17 Dec 2026) | src/data/generate_master_data.py | Sales, snapshots and movements still to come |
 | DEL-06 | Synthetic data generator v2 (five more files) | Day 19 | Not started | | |
 | DEL-07 | Data-quality checks (8 or more) and report | Day 20 | Not started | | |
 | DEL-08 | SQL query set (15 or more queries, cross-checked) | Day 25 | Not started | | |
@@ -157,7 +157,7 @@ Windows and links: DAILY_STUDY_PLAN.md, "Certificate checkpoints".
 
 | Certificate | Claim by | Status | Date earned | Certificate link |
 |---|---|---|---|---|
-| Kaggle: Python | Day 9 | In progress (4 of 7 lessons, 5 Dec 2026) | | |
+| Kaggle: Python | Day 9 | Done (all 7 lessons) | 16 Dec 2026 | https://www.kaggle.com/learn/certification/ahmedmotwaly/python |
 | Kaggle: Pandas | Day 20 | Not started | | |
 | Kaggle: Intro to SQL | Day 25 | Not started | | |
 | Microsoft Learn: Power BI learning paths | Day 27 | Not started | | |
@@ -248,6 +248,7 @@ Copy this block for each session. Newest on top.
 | 5 Dec 2026 | Validity vs Accuracy labels mixed (Validity used as the default answer) | Three questions in order: empty? visibly wrong from the desk? differs from reality? | |
 | 5 Dec 2026 | Reading info(): Non-null count vs row count | Compare the two numbers; met again in the Kaggle Pandas course (Days 15 to 20) | |
 | 12 Dec 2026 | SQL condition on the wrong column, or text that does not match exactly (`Personal_care`) | Before running: name the column the question is about; copy text values from the data | |
+| 13 Dec 2026 | Row duplication when a join key repeats in the other table (fan-out); explained with tables, not understood, parked at the learner's request | Re-teach hands-on with SQL JOIN on two tiny tables so the doubled total shows on screen; do not raise it before then | |
 
 ## Problems and fixes
 
