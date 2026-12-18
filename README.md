@@ -1,7 +1,9 @@
 # StockPilot AI
 
 Inventory intelligence and replenishment assistant for a fictional multi-branch retailer.
-Portfolio project built during a 90-day supply chain, data analytics and applied AI programme.
+Portfolio project built during a supply chain, data analytics and applied AI programme, started on 23 November 2026.
+Built by Ahmed Motwaly with Claude Code as pair programmer: the inventory logic, rules and planning calculations
+are his; the technical structure was built together and reviewed by him.
 
 > **Simulated data.** Every dataset, company, branch, supplier and result in this repository is synthetic.
 > Nothing comes from a real employer.
@@ -10,10 +12,10 @@ Portfolio project built during a 90-day supply chain, data analytics and applied
 
 | Item | Status |
 |---|---|
-| Planning and documentation | Complete (22 Nov 2026) |
-| Day 1 | Starts Monday 23 November 2026, after approval |
-| Application code | Not started. Code is added phase by phase |
-| Current version | v0.0 (documentation only) |
+| Planning and documentation | Complete (22 Nov 2026); programme redesigned as skill-based on 18 Dec 2026 (D-038) |
+| Data foundation | Stock sample loader, profiler and master data generator v1 with tests |
+| Application code | Not started. Added stage by stage |
+| Current version | v0.0 |
 
 Progress is recorded in [PROGRESS_TRACKER.md](PROGRESS_TRACKER.md).
 
@@ -124,8 +126,9 @@ python -m pytest
 
 | File | Purpose |
 |---|---|
-| [MASTER_PROGRAMME.md](MASTER_PROGRAMME.md) | The approved 90-day programme |
-| [DAILY_STUDY_PLAN.md](DAILY_STUDY_PLAN.md) | Master schedule: all 90 days |
+| [MASTER_PROGRAMME.md](MASTER_PROGRAMME.md) | Programme goals, phases and deliverables |
+| [docs/PROGRAMME_REDESIGN.md](docs/PROGRAMME_REDESIGN.md) | How the programme runs since 18 Dec 2026: rules, skill gates, joint build |
+| [DAILY_STUDY_PLAN.md](DAILY_STUDY_PLAN.md) | Skill gates with book chapters, later stages, certificates |
 | [PROGRESS_TRACKER.md](PROGRESS_TRACKER.md) | Record of actual progress |
 | [SKILLS_MATRIX.md](SKILLS_MATRIX.md) | Current and target skill levels |
 | [PROJECT_ARCHITECTURE.md](PROJECT_ARCHITECTURE.md) | System design |
@@ -141,5 +144,5 @@ python -m pytest
 
 ## Licence and author
 
-Licence: to be chosen on Day 1 (MIT proposed, see DECISIONS_LOG.md).
+Licence: MIT (see [LICENSE](LICENSE), DECISIONS_LOG.md D-026).
 Author: Ahmed Motwaly.

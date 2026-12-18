@@ -1,6 +1,8 @@
 # Master programme
 
-StockPilot AI: 90-Day Supply Chain, Data Analytics and AI Development Programme. Approved version, 22 November 2026.
+StockPilot AI: Supply Chain, Data Analytics and AI Development Programme. First approved 22 November 2026 as a
+90-day programme; redesigned on 18 December 2026 as a mastery-based programme (D-038). How the programme runs:
+[docs/PROGRAMME_REDESIGN.md](docs/PROGRAMME_REDESIGN.md). Gates and book chapters: [DAILY_STUDY_PLAN.md](DAILY_STUDY_PLAN.md).
 
 Related files: [README](README.md) · [Master programme](MASTER_PROGRAMME.md) · [Daily plan](DAILY_STUDY_PLAN.md) · [Progress](PROGRESS_TRACKER.md)
 
@@ -9,28 +11,27 @@ Related files: [README](README.md) · [Master programme](MASTER_PROGRAMME.md) ·
 | Item | Value |
 |---|---|
 | Start | Mon 23 Nov 2026 (Day 1) |
-| End | Sat 20 Feb 2027 (Day 90) |
-| Calendar days | 90 |
-| Study days | 78 (six study days, then one rest day; final six days are study days) |
-| Rest days | Days 7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77, 84 |
-| Hours per study day | 4.5 |
-| Total study hours | 351 |
+| Days 1 to 6 | Done under the original day-by-day plan (23 Nov to 18 Dec 2026) |
+| From Day 8 | Skill gates (D-038). A gate passes on a new problem solved independently, explained, and recalled at the next session |
+| End | Set by mastery. Estimate on 18 Dec 2026: about 70 to 85 more study days, revised after two weeks |
+| Rhythm | Six study days, then one rest day |
+| Hours per study day | 6 (was 4.5) |
 | Budget | 0 EUR required, 50 EUR maximum |
 | Operating system | Windows 11 |
-| Outside the 351 hours | 45 minutes daily for German and job applications |
+| Outside the study hours | 45 minutes daily for German and job applications |
 
-## 2. Daily time allocation (270 minutes)
+## 2. Daily time allocation (360 minutes)
 
 | Block | Minutes | Content |
 |---|---|---|
-| Supply chain concepts | 45 | One concept and one worked example |
-| Technical learning | 75 | One technical lesson with live typing |
-| Project development | 90 | The day's build task |
-| Exercises and documentation | 30 | Exercise and LEARNING_LOG notes. On Saturdays this block holds SQL and Excel practice |
-| Review and GitHub update | 30 | Tests, commit, push, PROGRESS_TRACKER.md update |
-| **Total** | **270** | 4.5 hours |
-
-Never cut the review block. It holds testing and commits.
+| Recall check | 15 | Earlier skills, no notes |
+| Inventory planning and Excel | 100 | One planning concept from the book, calculated by the learner in Excel |
+| SQL | 50 | One SQL skill on stock data |
+| Python | 90 | One Python skill, written by the learner |
+| Independent task | 30 | One new problem combining today's skills |
+| StockPilot build | 60 | Joint build under the interview rule |
+| Log and Git | 15 | Task levels, gate status, tests, commit |
+| **Total** | **360** | 6 hours, plus a 10-minute break after each block |
 
 ## 3. Career outcome
 
@@ -44,16 +45,10 @@ qualify anyone for senior planning or AI engineering roles on its own.
 
 ## 4. Phases
 
-| Phase | Name | Days | Dates | Study days | Hours |
-|---|---|---|---|---|---|
-| 1 | Foundations | 1 to 14 | Mon 23 Nov 2026 to Sun 6 Dec 2026 | 12 | 54 |
-| 2 | Data analytics | 15 to 28 | Mon 7 Dec 2026 to Sun 20 Dec 2026 | 12 | 54 |
-| 3 | Inventory planning engine | 29 to 42 | Mon 21 Dec 2026 to Sun 3 Jan 2027 | 12 | 54 |
-| 4 | Forecasting and supply-chain performance | 43 to 56 | Mon 4 Jan 2027 to Sun 17 Jan 2027 | 12 | 54 |
-| 5 | StockPilot application and LLM integration | 57 to 70 | Mon 18 Jan 2027 to Sun 31 Jan 2027 | 12 | 54 |
-| 6 | AI agent and professional controls | 71 to 84 | Mon 1 Feb 2027 to Sun 14 Feb 2027 | 12 | 54 |
-| 7 | Portfolio and career preparation | 85 to 90 | Mon 15 Feb 2027 to Sat 20 Feb 2027 | 6 | 27 |
-| | **Total** | 1 to 90 | | **78** | **351** |
+The phase goals, deliverables and assessment criteria below are kept. Their day numbers and dates are from the
+original plan and no longer apply: since D-038 each phase starts when its gates pass. The mapping from phases to
+stages and gates is in [DAILY_STUDY_PLAN.md](DAILY_STUDY_PLAN.md), "Later stages". Deliverable due days below are
+the original targets, kept for reference only.
 
 ### Phase 1. Foundations (Days 1 to 14)
 
@@ -196,9 +191,10 @@ qualify anyone for senior planning or AI engineering roles on its own.
 3. Every numerical claim in an AI answer carries an evidence record (source tool, business rule, returned result, dataset and record).
 4. No automatic purchase orders. No supplier contact. A person approves every proposal.
 5. The mock AI provider works without an API key at all times.
-6. One lesson at a time. A milestone is verified before the next starts.
+6. One gate at a time per track. A gate passes only on a new problem solved independently, explained and recalled (D-038).
 7. No silent changes. Changes go through [DECISIONS_LOG.md](DECISIONS_LOG.md).
-8. Behind schedule: cut optional features in the order in [RISKS_AND_RECOVERY.md](RISKS_AND_RECOVERY.md). Never cut testing or documentation.
+8. If the estimate slips badly, cut optional features in the order in [RISKS_AND_RECOVERY.md](RISKS_AND_RECOVERY.md). Never cut testing, documentation or the gate rule.
+9. StockPilot is a joint build: the learner owns the business logic and the planning calculations; Claude builds the technical structure; every part must pass the interview rule (D-038).
 
 ## 7. Technology stack
 
@@ -226,40 +222,13 @@ qualify anyone for senior planning or AI engineering roles on its own.
 
 A Claude subscription and API usage are billed separately. The programme runs at 0 EUR extra: Claude Code on Pro, the app in mock mode.
 
-## 9. Evidence status on 15 January 2027 (Day 54)
+## 9. Evidence status
 
-Day 54 is Friday 15 January 2027. Day 56 is a rest day. Phase 4 closes on Day 55. On Day 54, only deliverables due
-on or before Day 54 count as complete. On Day 54 the real status is recorded in PROGRESS_TRACKER.md.
-
-| ID | Deliverable | Due | Status on Day 54 |
-|---|---|---|---|
-| DEL-01 | Repository and workspace pushed to GitHub | Day 1 | Complete, if on schedule |
-| DEL-02 | Data dictionary reviewed, questions logged | Day 6 | Complete, if on schedule |
-| DEL-03 | Baseline skills assessment recorded | Day 6 | Complete, if on schedule |
-| DEL-04 | Validation and cleaning scripts for the v1 files | Day 12 | Complete, if on schedule |
-| DEL-05 | Synthetic data generator v1 (six files) with tests | Day 13 | Complete, if on schedule |
-| DEL-06 | Synthetic data generator v2 (five more files) | Day 19 | Complete, if on schedule |
-| DEL-07 | Data-quality checks (8 or more) and report | Day 20 | Complete, if on schedule |
-| DEL-08 | SQL query set (15 or more queries, cross-checked) | Day 25 | Complete, if on schedule |
-| DEL-09 | Power BI dashboard v1 (8 or more KPIs) | Day 27 | Complete, if on schedule |
-| DEL-10 | Branch performance report | Day 27 | Complete, if on schedule |
-| DEL-11 | ABC and XYZ module with tests | Day 31 | Complete, if on schedule |
-| DEL-12 | Planning engine: safety stock, reorder point, EOQ, proposals | Day 40 | Complete, if on schedule |
-| DEL-13 | Stockout and excess detection | Day 41 | Complete, if on schedule |
-| DEL-14 | Calculation test suite (30 or more tests, 5 hand checks) | Day 41 | Complete, if on schedule |
-| DEL-15 | Forecast module (naive, moving average, smoothing, metrics) with tests | Day 48 | Complete, if on schedule |
-| DEL-16 | Forecast comparison report | Day 50 | Complete, if on schedule |
-| DEL-17 | Supplier performance analysis | Day 52 | Complete, if on schedule |
-| DEL-18 | Inventory exception report | Day 55 | Partial: work in progress on Day 54 |
-| DEL-19 | Project 3 case study draft (final version Day 88) | Day 55 | Partial: work in progress on Day 54 |
-
-Not available on Day 54: the application (Phase 5), the AI briefing, the agent and approval workflow.
-
-**Evidence usable in applications on Day 54:** public repository, synthetic dataset and generator, validation scripts,
-SQL query set, Power BI dashboard and branch report, tested planning engine, forecast module and comparison report,
-supplier analysis. Exception report and Project 3 are work in progress.
+The fixed evidence table for 15 January 2027 (Day 54) no longer applies after D-038. Deliverable status is kept in
+[PROGRESS_TRACKER.md](PROGRESS_TRACKER.md); what can be shown to employers is whatever has passed its gates and the
+interview rule at that date.
 
 ## 10. Weekly assessment
 
-Each Saturday: a 20-minute quiz on the week, the milestone checklist and a PROGRESS_TRACKER.md review.
-Each phase ends with the acceptance criteria above.
+Each week, on the last study day: a 20-minute quiz on the week without notes, gate status review, the backlog of
+plan ideas, and a PROGRESS_TRACKER.md review. Each phase ends with the acceptance criteria above.

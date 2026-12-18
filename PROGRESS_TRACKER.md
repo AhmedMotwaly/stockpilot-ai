@@ -1,20 +1,24 @@
 # Progress tracker
 
-Record of actual progress. The plan is in [DAILY_STUDY_PLAN.md](DAILY_STUDY_PLAN.md).
+Record of actual progress. Since D-038 the programme runs by skill gates: rules in
+[docs/PROGRAMME_REDESIGN.md](docs/PROGRAMME_REDESIGN.md), gates in [DAILY_STUDY_PLAN.md](DAILY_STUDY_PLAN.md),
+task-level learning record in [LEARNING_LOG.md](LEARNING_LOG.md).
 Claude Code updates this file at the end of every study session.
 
-Status values: Not started, In progress, Done, Partial, Behind, Rest day.
+Status values: Not started, In progress, Done, Partial, Rest day. Gates: Not started, In progress, Passed (date).
+Project status and learning status are recorded separately.
 
 ## Current position
 
 | Item | Value |
 |---|---|
-| Today's programme day | 6 done (13 to 18 Dec 2026); Day 7 is a rest day |
-| Next exact task | Lag review (20 days behind): decide with the learner how to catch up, record it in DECISIONS_LOG.md. Then Day 8: demand patterns, pytest modules and imports, configuration for the generator |
-| Study days completed | 6 of 78 |
-| Hours completed | 27 of 351 (planned hours of the completed days) |
-| Days behind plan | 20 (Day 6 was planned for 28 Nov 2026, finished 18 Dec 2026; it took several sessions) |
-| Last commit | docs: record kaggle python certificate and day 6 progress (c91e6fa) |
+| Today's programme day | Days 1 to 6 done (23 Nov to 18 Dec 2026). Programme redesigned on 18 Dec 2026 (D-038). Next study day: Day 8 |
+| Current stage | Foundation: Track P (planning and Excel), Track S (SQL), Track Y (Python from zero), plus the StockPilot build block |
+| Current gates | P1, S1, Y1 (not started) |
+| Next exact task | Day 8, first session under D-038 (docs/PROGRAMME_REDESIGN.md section 12): recall on two diagnostic SQL questions; P1 average demand and standard deviation in Excel (Chopra 12.2); S1 COUNT and AVG with GROUP BY; Y1 variables and print, written by the learner; StockPilot build: confirm the differentiators (section 7a) and walk through the master data generator |
+| Study days completed | 6 |
+| Estimate to finish | About 70 to 85 more study days at 6 hours (estimate of 18 Dec 2026; revise after two weeks) |
+| Last commit | docs: complete day 6 with sql exercises, baseline skills and lesson notes (f8a5bd3) |
 | Open errors | None in project code. The claude-mem plugin's background worker is unreachable and repeats a hook warning; unrelated to this project |
 
 ## Daily status
@@ -27,94 +31,20 @@ Status values: Not started, In progress, Done, Partial, Behind, Rest day.
 | 4 | Thu 26 Nov 2026 | 1 | Done (3 to 5 Dec 2026) | see Day 4 log | Profiling script finds 4 of 4 planted problems; 7 tests pass |
 | 5 | Fri 27 Nov 2026 | 1 | Done (7 to 12 Dec 2026) | see Day 5 log | Load script loads 20 of 20 rows; 8 queries give the expected row counts; 11 tests pass |
 | 6 | Sat 28 Nov 2026 | 1 | Done (13 to 18 Dec 2026) | see Day 6 log | Supply chain, technical and build blocks done. Dictionary review gave 13 questions (Q-01 to Q-13), D-035 to D-037. Generator v1 writes 4 master files (5,000 SKUs) and passes all rules; 20 tests pass. SQL Q1 to Q5 and Excel pivot done; GROUP BY understood through the pivot; baseline quiz recorded (DEL-03) |
-| 7 | Sun 29 Nov 2026 | Rest | Rest day | | |
-| 8 | Mon 30 Nov 2026 | 1 | Not started | | |
-| 9 | Tue 1 Dec 2026 | 1 | Not started | | |
-| 10 | Wed 2 Dec 2026 | 1 | Not started | | |
-| 11 | Thu 3 Dec 2026 | 1 | Not started | | |
-| 12 | Fri 4 Dec 2026 | 1 | Not started | | |
-| 13 | Sat 5 Dec 2026 | 1 | Not started | | |
-| 14 | Sun 6 Dec 2026 | Rest | Rest day | | |
-| 15 | Mon 7 Dec 2026 | 2 | Not started | | |
-| 16 | Tue 8 Dec 2026 | 2 | Not started | | |
-| 17 | Wed 9 Dec 2026 | 2 | Not started | | |
-| 18 | Thu 10 Dec 2026 | 2 | Not started | | |
-| 19 | Fri 11 Dec 2026 | 2 | Not started | | |
-| 20 | Sat 12 Dec 2026 | 2 | Not started | | |
-| 21 | Sun 13 Dec 2026 | Rest | Rest day | | |
-| 22 | Mon 14 Dec 2026 | 2 | Not started | | |
-| 23 | Tue 15 Dec 2026 | 2 | Not started | | |
-| 24 | Wed 16 Dec 2026 | 2 | Not started | | |
-| 25 | Thu 17 Dec 2026 | 2 | Not started | | |
-| 26 | Fri 18 Dec 2026 | 2 | Not started | | |
-| 27 | Sat 19 Dec 2026 | 2 | Not started | | |
-| 28 | Sun 20 Dec 2026 | Rest | Rest day | | |
-| 29 | Mon 21 Dec 2026 | 3 | Not started | | |
-| 30 | Tue 22 Dec 2026 | 3 | Not started | | |
-| 31 | Wed 23 Dec 2026 | 3 | Not started | | |
-| 32 | Thu 24 Dec 2026 | 3 | Not started | | |
-| 33 | Fri 25 Dec 2026 | 3 | Not started | | |
-| 34 | Sat 26 Dec 2026 | 3 | Not started | | |
-| 35 | Sun 27 Dec 2026 | Rest | Rest day | | |
-| 36 | Mon 28 Dec 2026 | 3 | Not started | | |
-| 37 | Tue 29 Dec 2026 | 3 | Not started | | |
-| 38 | Wed 30 Dec 2026 | 3 | Not started | | |
-| 39 | Thu 31 Dec 2026 | 3 | Not started | | |
-| 40 | Fri 1 Jan 2027 | 3 | Not started | | |
-| 41 | Sat 2 Jan 2027 | 3 | Not started | | |
-| 42 | Sun 3 Jan 2027 | Rest | Rest day | | |
-| 43 | Mon 4 Jan 2027 | 4 | Not started | | |
-| 44 | Tue 5 Jan 2027 | 4 | Not started | | |
-| 45 | Wed 6 Jan 2027 | 4 | Not started | | |
-| 46 | Thu 7 Jan 2027 | 4 | Not started | | |
-| 47 | Fri 8 Jan 2027 | 4 | Not started | | |
-| 48 | Sat 9 Jan 2027 | 4 | Not started | | |
-| 49 | Sun 10 Jan 2027 | Rest | Rest day | | |
-| 50 | Mon 11 Jan 2027 | 4 | Not started | | |
-| 51 | Tue 12 Jan 2027 | 4 | Not started | | |
-| 52 | Wed 13 Jan 2027 | 4 | Not started | | |
-| 53 | Thu 14 Jan 2027 | 4 | Not started | | |
-| 54 | Fri 15 Jan 2027 | 4 | Not started | | |
-| 55 | Sat 16 Jan 2027 | 4 | Not started | | |
-| 56 | Sun 17 Jan 2027 | Rest | Rest day | | |
-| 57 | Mon 18 Jan 2027 | 5 | Not started | | |
-| 58 | Tue 19 Jan 2027 | 5 | Not started | | |
-| 59 | Wed 20 Jan 2027 | 5 | Not started | | |
-| 60 | Thu 21 Jan 2027 | 5 | Not started | | |
-| 61 | Fri 22 Jan 2027 | 5 | Not started | | |
-| 62 | Sat 23 Jan 2027 | 5 | Not started | | |
-| 63 | Sun 24 Jan 2027 | Rest | Rest day | | |
-| 64 | Mon 25 Jan 2027 | 5 | Not started | | |
-| 65 | Tue 26 Jan 2027 | 5 | Not started | | |
-| 66 | Wed 27 Jan 2027 | 5 | Not started | | |
-| 67 | Thu 28 Jan 2027 | 5 | Not started | | |
-| 68 | Fri 29 Jan 2027 | 5 | Not started | | |
-| 69 | Sat 30 Jan 2027 | 5 | Not started | | |
-| 70 | Sun 31 Jan 2027 | Rest | Rest day | | |
-| 71 | Mon 1 Feb 2027 | 6 | Not started | | |
-| 72 | Tue 2 Feb 2027 | 6 | Not started | | |
-| 73 | Wed 3 Feb 2027 | 6 | Not started | | |
-| 74 | Thu 4 Feb 2027 | 6 | Not started | | |
-| 75 | Fri 5 Feb 2027 | 6 | Not started | | |
-| 76 | Sat 6 Feb 2027 | 6 | Not started | | |
-| 77 | Sun 7 Feb 2027 | Rest | Rest day | | |
-| 78 | Mon 8 Feb 2027 | 6 | Not started | | |
-| 79 | Tue 9 Feb 2027 | 6 | Not started | | |
-| 80 | Wed 10 Feb 2027 | 6 | Not started | | |
-| 81 | Thu 11 Feb 2027 | 6 | Not started | | |
-| 82 | Fri 12 Feb 2027 | 6 | Not started | | |
-| 83 | Sat 13 Feb 2027 | 6 | Not started | | |
-| 84 | Sun 14 Feb 2027 | Rest | Rest day | | |
-| 85 | Mon 15 Feb 2027 | 7 | Not started | | |
-| 86 | Tue 16 Feb 2027 | 7 | Not started | | |
-| 87 | Wed 17 Feb 2027 | 7 | Not started | | |
-| 88 | Thu 18 Feb 2027 | 7 | Not started | | |
-| 89 | Fri 19 Feb 2027 | 7 | Not started | | |
-| 90 | Sat 20 Feb 2027 | 7 | Not started | | |
+| 7 | Sun 29 Nov 2026 | Rest | Rest day | | 18 Dec 2026 used for the programme review, diagnostic and redesign (D-038); not counted as a study day |
+
+From Day 8, study days are numbered in the order they happen and record the gates worked on.
+
+| Day | Date | Gates worked on | Status | Commit | Notes |
+|---|---|---|---|---|---|
+| 8 | | P1, S1, Y1 | Not started | | First session under D-038 |
 
 ## Deliverable status
 
-| ID | Deliverable | Due | Status | Evidence (file or link) | Notes |
+Due days are the original targets, kept for reference. Since D-038 a deliverable is due when its gates pass
+(DAILY_STUDY_PLAN.md, "Later stages").
+
+| ID | Deliverable | Original due | Status | Evidence (file or link) | Notes |
 |---|---|---|---|---|---|
 | DEL-01 | Repository and workspace pushed to GitHub | Day 1 | Done | https://github.com/AhmedMotwaly/stockpilot-ai (commit 27d8a58) | |
 | DEL-02 | Data dictionary reviewed, questions logged | Day 6 | Done (17 Dec 2026) | DATA_DICTIONARY.md section 8 | 13 learner questions, 12 answered, 1 deferred to v2 |
@@ -151,11 +81,32 @@ Status values: Not started, In progress, Done, Partial, Behind, Rest day.
 | DEL-33 | CV text, LinkedIn text, interview presentation | Day 90 | Not started | | |
 | DEL-34 | Personal portfolio website on GitHub Pages | Day 90 | Not started | | Added by D-031 |
 
+## Gate status
+
+A gate passes on a new problem solved independently, explained, and recalled at the next session (D-038).
+
+| Track | Gates passed | In progress | Next |
+|---|---|---|---|
+| P: Inventory planning and Excel | None | None | P1 |
+| S: SQL | None (SELECT, WHERE and GROUP BY with SUM shown independently in the diagnostic) | None | S1 |
+| Y: Python | None | None | Y1 |
+
+StockPilot parts walked through under the interview rule: none yet. Waiting: generate_master_data.py,
+load_stock_to_sqlite.py, profile_stock.py, stock_status.py.
+
+## Backlog
+
+Plan ideas raised during sessions, reviewed at the weekly review (rule R10).
+
+| Date | Idea | Status |
+|---|---|---|
+| 18 Dec 2026 | Confirm the StockPilot differentiators (PROGRAMME_REDESIGN.md section 7a) and collect the learner's own work pain points as candidate features | Planned for Day 8 build block |
+
 ## Certificates
 
-Windows and links: DAILY_STUDY_PLAN.md, "Certificate checkpoints".
+Links and when each is taken: DAILY_STUDY_PLAN.md, "Certificates".
 
-| Certificate | Claim by | Status | Date earned | Certificate link |
+| Certificate | Original claim by | Status | Date earned | Certificate link |
 |---|---|---|---|---|
 | Kaggle: Python | Day 9 | Done (all 7 lessons) | 16 Dec 2026 | https://www.kaggle.com/learn/certification/ahmedmotwaly/python |
 | Kaggle: Pandas | Day 20 | Not started | | |
@@ -168,6 +119,18 @@ Windows and links: DAILY_STUDY_PLAN.md, "Certificate checkpoints".
 ## Session log
 
 Copy this block for each session. Newest on top.
+
+### Programme review and redesign, 18 Dec 2026 (not a study day)
+
+- What happened: the learner said six days gave only basics and that design reviews felt like teaching Claude. He
+  shared six external AI reviews of the method. A no-help diagnostic set the real starting levels (LEARNING_LOG.md).
+  The programme was redesigned and approved as D-038 (docs/PROGRAMME_REDESIGN.md).
+- Decisions by the learner: 6 hours per study day; end date by mastery; planning, Excel and SQL first; StockPilot as
+  a joint build with no per-file Claude labels; procurement and business-terms topics kept as gates P12 to P18.
+- Files changed: DECISIONS_LOG.md, CLAUDE.md, DAILY_LESSON_TEMPLATE.md, MASTER_PROGRAMME.md, DAILY_STUDY_PLAN.md,
+  SKILLS_MATRIX.md, PROGRESS_TRACKER.md, LEARNING_LOG.md, README.md, docs/lessons/day-03.md (four corrections),
+  docs/PROGRAMME_REDESIGN.md, practice/diagnostic/task1_python.py.
+- Next task: Day 8, first session under D-038.
 
 ### Day 6, 13 to 18 Dec 2026
 - Topics studied: keys, dates and relationships in a dataset; Git branches and commit messages; reading a data dictionary; master data, item hierarchy, sellable unit vs supplier pack, lifecycle status, regional warehouses, lead time per supplier and warehouse, MOV vs MOQ, gross margin vs markup; procurement gaps (three-way match, landed cost, price breaks, fill rate); SQL: calculated columns, WHERE on a formula, AND with two conditions, GROUP BY with SUM and COUNT, sorting by an aggregate.

@@ -38,8 +38,9 @@ Rule: when a command fails, stop, read the full error, fix it, then continue.
 
 ## 3. Schedule slip rule
 
-Behind by up to 2 study days: use rest days for catch-up. Behind by more than 2 study days: apply the cut order and
-record the cut in DECISIONS_LOG.md.
+Since D-038 there is no fixed calendar; progress is measured against the estimate in PROGRESS_TRACKER.md.
+At each two-week review: if the gates passed are more than 20 percent behind the estimate, revise the estimate with
+the learner and, if needed, apply the cut order. Record the cut in DECISIONS_LOG.md. Never skip a gate to catch up.
 
 ## 4. Cut order (cut from the top; never cut tests or documentation)
 

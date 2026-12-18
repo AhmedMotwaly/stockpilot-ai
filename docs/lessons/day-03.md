@@ -42,9 +42,12 @@ Turnover is for comparing periods; days are for explaining to people outside inv
 | Home | 900,000 | 110,000 | 8.2 | 44.6 |
 | Total | 4,800,000 | 400,000 | 12.0 | 30.4 |
 
-Kitchen and Home hold 260,000 EUR, which is 65 percent of all inventory cash, at about 45 days of cover,
-while Personal care and Electronics accessories run at 15 to 18 days. The answer is not "cut stock",
-it is "move stock between categories".
+Kitchen and Home hold 260,000 EUR, which is 65 percent of all inventory cash, at about 45 days of inventory,
+while Personal care and Electronics accessories run at 15 to 18 days of inventory. This is a question to
+investigate, not a conclusion: before changing inventory investment by category, check availability, service
+targets and lead times for each category, which this table does not show. (Corrected 18 Dec 2026, D-038: the
+earlier text said "days of cover" and "move stock between categories"; days of inventory is a value and COGS
+measure, and the data does not support the move.)
 
 The turnover column must not be averaged: (20.0 + 24.0 + 13.3 + 10.0 + 8.0 + 8.2) / 6 = 13.9, which is
 not 12.0. A ratio is recalculated from the totals of the numerator and denominator. This is a common
@@ -52,12 +55,16 @@ interview trap.
 
 **Availability.** Three definitions that give different answers for the same week:
 - In-stock rate: 500 SKUs x 10 stores x 30 days = 150,000 SKU-store-days; 6,000 at zero stock gives
-  96.0 percent. Weighted by demand it falls to about 91 percent, because the fastest movers are the ones
-  that run out. Always ask whether an availability figure is demand-weighted.
+  96.0 percent. Weighted by demand it can be lower when the fastest movers are the ones that run out; the
+  demand-weighted figure needs the demand of each SKU-store-day and cannot be calculated from the numbers
+  above. Always ask whether an availability figure is demand-weighted. (Corrected 18 Dec 2026, D-038: the
+  earlier text gave "about 91 percent" as if it followed from these numbers.)
 - Line fill rate: 1,150 of 1,250 requested lines shipped complete = 92 percent.
-- Order fill rate: 180 of 240 orders complete = 75 percent. Order fill is always lower than line fill,
-  and it collapses as orders get longer: 0.92 to the power of 10 is about 0.43, so a 10-line order
-  arrives complete less than half the time. This is how a supplier can advertise 98 percent service
+- Order fill rate: 180 of 240 orders complete = 75 percent. Order fill is usually lower than line fill for
+  multi-line orders, but not always: with single-line orders the two are equal. If each line failed
+  independently, a 10-line order at 92 percent line fill would arrive complete 0.92 to the power of 10, about
+  43 percent of the time; in practice failures are often linked (one supplier, one truck), so this is a rough
+  guide. (Corrected 18 Dec 2026, D-038: the earlier text said "always lower".) This is how a supplier can advertise 98 percent service
   while the receiving bay is full of short deliveries.
 
 **Stock record accuracy.** This KPI gates the other three, because every calculation in this project
@@ -80,6 +87,9 @@ trap above.
 |---|---|---|
 | High turnover | Too lean; service pays for the cash saving | Good; protect it |
 | Low turnover | Wrong mix. Most common and most expensive | Overstocked |
+
+"High" and "low" need a target or a benchmark for the category; the grid gives a hypothesis to check, not a
+verdict. (Added 18 Dec 2026, D-038.)
 
 **Days of cover** (BR-13) is the per-SKU version in units: on hand / average daily demand. Example:
 900 units at 5 per day = 180 days. With a 120-day limit, excess = 900 - (120 x 5) = 300 units,
