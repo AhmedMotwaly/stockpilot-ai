@@ -14,7 +14,7 @@ Project status and learning status are recorded separately.
 |---|---|
 | Today's programme day | Days 1 to 6 done (23 Nov to 18 Dec 2026). Programme redesigned on 18 Dec 2026 (D-038). Next study day: Day 8 |
 | Current stage | Foundation: Track P (planning and Excel), Track S (SQL), Track Y (Python from zero), plus the StockPilot build block |
-| Current gates | P1, S1, Y1 (not started) |
+| Current gates | Phase 1 (MVP): P1, S1, Y1 (not started). Planning documents frozen until these pass (D-040) |
 | Next exact task | Day 8, first session under D-038 (docs/PROGRAMME_REDESIGN.md section 12): recall on two diagnostic SQL questions; P1 average demand and standard deviation in Excel (Chopra 12.2); S1 COUNT and AVG with GROUP BY; Y1 variables and print, written by the learner; StockPilot build: confirm the differentiators (section 7a) and walk through the master data generator |
 | Study days completed | 6 |
 | Estimate to finish | About 70 to 85 more study days at 6 hours (estimate of 18 Dec 2026; revise after two weeks) |
@@ -112,8 +112,9 @@ Links and when each is taken: DAILY_STUDY_PLAN.md, "Certificates".
 | Kaggle: Pandas | Day 20 | Not started | | |
 | Kaggle: Intro to SQL | Day 25 | Not started | | |
 | Microsoft Learn: Power BI learning paths | Day 27 | Not started | | |
-| Anthropic Academy: AI Fluency | Day 69 | Not started | | |
+| Anthropic Academy: AI Fluency | Day 69 | Done, confirmed by the learner 18 Dec 2026 | Before 18 Dec 2026 | Certificate file in the learner's records |
 | Anthropic Academy: Building with the Claude API | Day 76 | Not started | | |
+| AIGPE Lean Six Sigma White Belt | Outside the programme | Done, confirmed by the learner 18 Dec 2026 | Before 18 Dec 2026 | Certificate file in the learner's records |
 | Optional: Microsoft PL-300 | Learner's choice | Not decided | | |
 
 ## Session log
@@ -130,6 +131,9 @@ Copy this block for each session. Newest on top.
 - Files changed: DECISIONS_LOG.md, CLAUDE.md, DAILY_LESSON_TEMPLATE.md, MASTER_PROGRAMME.md, DAILY_STUDY_PLAN.md,
   SKILLS_MATRIX.md, PROGRESS_TRACKER.md, LEARNING_LOG.md, README.md, docs/lessons/day-03.md (four corrections),
   docs/PROGRAMME_REDESIGN.md, practice/diagnostic/task1_python.py.
+- Later the same day: D-039 maps all MSc courses and other course material to gates; new gates P32 and P33;
+  candidate features 6 to 9. D-040 then split the plan into Phase 1 (MVP) and Phase 2 (backlog), froze planning
+  documents until P1, S1 and Y1 pass, and confirmed the AI Fluency and Lean Six Sigma White Belt certificates.
 - Next task: Day 8, first session under D-038.
 
 ### Day 6, 13 to 18 Dec 2026

@@ -116,7 +116,7 @@ Each line is one gate. Pass criterion for every gate: rule R5.
 | P9 | Forecast error: bias, MAE, MAPE, RMSE | Compare two forecasts and choose one, with reasons | Vandeput, *Data Science for Supply Chain Forecasting* ch. 2; Chopra 7.6; MSc OIM 2.4 |
 | P10 | Exponential smoothing | Simple and trend smoothing in Excel; choose alpha | Vandeput, *Data Science for Supply Chain Forecasting* ch. 3 and 5; Chopra 7.5 and 7.7 |
 | P11 | Inventory KPIs, corrected | Turnover, days of inventory versus days of cover, availability, fill rates, accuracy, from raw data | Chopra ch. 13; corrected Day 3 notes |
-| P12 to P31 | Profit measures, business terms, procurement, then the D-032 to D-034 topics | See DAILY_STUDY_PLAN.md | Named chapters in DAILY_STUDY_PLAN.md |
+| P12 to P33 | Profit measures, business terms, procurement, the D-032 to D-034 topics, product life cycle, category portfolio | See DAILY_STUDY_PLAN.md | Named chapters, MSc course units and course material in DAILY_STUDY_PLAN.md (D-039) |
 
 Excel skills are taught inside these gates when they are needed: `SUMIF` and `SUMIFS`, `COUNTIF`, `AVERAGEIF`,
 absolute references, `IF`, `XLOOKUP`, pivot tables, `NORM.S.INV` and charts.
@@ -237,6 +237,18 @@ features come from real operational problems and are rare in junior portfolios:
    a planner approves.
 5. **A realistic synthetic retailer.** Multi-branch, 16 categories and 110 subcategories, suppliers with lead times,
    procurement documents, seasonal and intermittent demand.
+**Phase 2 backlog, not committed (D-040).** Ideas only; one enters the build only with available data, a clear
+business value, a passed prerequisite gate and an acceptance test.
+
+6. **SKU segmentation by cluster analysis** (MSc Data Science 5.2). Groups items by several demand features. It
+   answers a different question from ABC-XYZ and is not more accurate; it comes after the learner has built ABC-XYZ.
+7. **Category portfolio view** (MSc Strategic Management 5.4, 5.5). A real BCG matrix needs market growth and
+   relative market share, which the synthetic data does not have; a growth and margin view is possible but must not
+   be called BCG.
+8. **Product life cycle awareness** (MSc Strategic Management 4.3). Different forecast and excess rules for new,
+   mature and phase-out items.
+9. **Decision support positioning** (MSc Data Utilization Unit 7). Used in the README once the system makes a
+   real recommendation.
 
 The learner may add pain points from his own work; each one becomes a candidate feature.
 
@@ -267,7 +279,7 @@ shorten the foundation stage in full proportion.
 | Portfolio | Later stage 5 | 5 |
 | **Total** | | **about 70 to 85 study days** (about 80 to 100 calendar days with rest days), against 72 remaining in the old plan |
 
-Gates P12 to P31 (profit measures, business terms, procurement and the D-032 to D-034 topics) run in the planning
+Gates P12 to P33 (profit measures, business terms, procurement and the D-032 to D-034 topics) run in the planning
 block during the later stages, so they are inside these estimates, not added on top.
 
 The joint StockPilot build block (60 minutes daily) runs from the first session, so project work does not wait for

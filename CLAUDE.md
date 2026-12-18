@@ -22,6 +22,10 @@ The programme is docs/PROGRAMME_REDESIGN.md. The record is PROGRESS_TRACKER.md a
 Changes go through DECISIONS_LOG.md with a reason, only after the learner approves, and never in the middle of a
 session (ideas go to the backlog in PROGRESS_TRACKER.md).
 
+Phase 1 (MVP) comes first; Phase 2 backlog items never block it (D-040). Documentation freeze: until gates P1, S1
+and Y1 pass, do not edit planning files; only the end-of-session record (LEARNING_LOG.md entry, tracker session log)
+is updated. Progress is measured by passed gates and working, tested code, not by edited documents.
+
 ## Teaching rules
 
 - The learner writes the code: Python, SQL and Excel. You explain, review and give hints. Never write the learner's
