@@ -9,12 +9,12 @@ Status values: Not started, In progress, Done, Partial, Behind, Rest day.
 
 | Item | Value |
 |---|---|
-| Today's programme day | 6 (In progress, 13 to 17 Dec 2026) |
-| Next exact task | Day 6 exercises: 5 SQL questions and one Excel pivot on the sample CSV, then the baseline skills quiz (DEL-03, levels into SKILLS_MATRIX.md). Then the review block and the lag review |
-| Study days completed | 5 of 78 |
-| Hours completed | 22.5 of 351 (planned hours of the completed days) |
-| Days behind plan | 15 (Day 5 was planned for 27 Nov 2026, finished 12 Dec 2026; it took several sessions) |
-| Last commit | feat: add day 5 sqlite load script and first queries (see git log) |
+| Today's programme day | 6 done (13 to 18 Dec 2026); Day 7 is a rest day |
+| Next exact task | Lag review (20 days behind): decide with the learner how to catch up, record it in DECISIONS_LOG.md. Then Day 8: demand patterns, pytest modules and imports, configuration for the generator |
+| Study days completed | 6 of 78 |
+| Hours completed | 27 of 351 (planned hours of the completed days) |
+| Days behind plan | 20 (Day 6 was planned for 28 Nov 2026, finished 18 Dec 2026; it took several sessions) |
+| Last commit | docs: record kaggle python certificate and day 6 progress (c91e6fa) |
 | Open errors | None in project code. The claude-mem plugin's background worker is unreachable and repeats a hook warning; unrelated to this project |
 
 ## Daily status
@@ -26,7 +26,7 @@ Status values: Not started, In progress, Done, Partial, Behind, Rest day.
 | 3 | Wed 25 Nov 2026 | 1 | Done (1 to 2 Dec 2026) | 7550430 | Stock value 9111.40 EUR matches hand check; teaching style changed mid-day |
 | 4 | Thu 26 Nov 2026 | 1 | Done (3 to 5 Dec 2026) | see Day 4 log | Profiling script finds 4 of 4 planted problems; 7 tests pass |
 | 5 | Fri 27 Nov 2026 | 1 | Done (7 to 12 Dec 2026) | see Day 5 log | Load script loads 20 of 20 rows; 8 queries give the expected row counts; 11 tests pass |
-| 6 | Sat 28 Nov 2026 | 1 | In progress (13 to 17 Dec 2026) | | Supply chain, technical and build blocks done. Dictionary review gave 13 questions (Q-01 to Q-13), D-035 to D-037. Generator v1 writes 4 master files (5,000 SKUs) and passes all rules; 20 tests pass. Exercises and quiz remain |
+| 6 | Sat 28 Nov 2026 | 1 | Done (13 to 18 Dec 2026) | see Day 6 log | Supply chain, technical and build blocks done. Dictionary review gave 13 questions (Q-01 to Q-13), D-035 to D-037. Generator v1 writes 4 master files (5,000 SKUs) and passes all rules; 20 tests pass. SQL Q1 to Q5 and Excel pivot done; GROUP BY understood through the pivot; baseline quiz recorded (DEL-03) |
 | 7 | Sun 29 Nov 2026 | Rest | Rest day | | |
 | 8 | Mon 30 Nov 2026 | 1 | Not started | | |
 | 9 | Tue 1 Dec 2026 | 1 | Not started | | |
@@ -118,7 +118,7 @@ Status values: Not started, In progress, Done, Partial, Behind, Rest day.
 |---|---|---|---|---|---|
 | DEL-01 | Repository and workspace pushed to GitHub | Day 1 | Done | https://github.com/AhmedMotwaly/stockpilot-ai (commit 27d8a58) | |
 | DEL-02 | Data dictionary reviewed, questions logged | Day 6 | Done (17 Dec 2026) | DATA_DICTIONARY.md section 8 | 13 learner questions, 12 answered, 1 deferred to v2 |
-| DEL-03 | Baseline skills assessment recorded | Day 6 | Not started | | |
+| DEL-03 | Baseline skills assessment recorded | Day 6 | Done (18 Dec 2026) | SKILLS_MATRIX.md | 8-question quiz plus Days 1 to 6 work; levels agreed with the learner |
 | DEL-04 | Validation and cleaning scripts for the v1 files | Day 12 | Not started | | |
 | DEL-05 | Synthetic data generator v1 (six files) with tests | Day 13 | In progress (master files done, 17 Dec 2026) | src/data/generate_master_data.py | Sales, snapshots and movements still to come |
 | DEL-06 | Synthetic data generator v2 (five more files) | Day 19 | Not started | | |
@@ -168,6 +168,17 @@ Windows and links: DAILY_STUDY_PLAN.md, "Certificate checkpoints".
 ## Session log
 
 Copy this block for each session. Newest on top.
+
+### Day 6, 13 to 18 Dec 2026
+- Topics studied: keys, dates and relationships in a dataset; Git branches and commit messages; reading a data dictionary; master data, item hierarchy, sellable unit vs supplier pack, lifecycle status, regional warehouses, lead time per supplier and warehouse, MOV vs MOQ, gross margin vs markup; procurement gaps (three-way match, landed cost, price breaks, fill rate); SQL: calculated columns, WHERE on a formula, AND with two conditions, GROUP BY with SUM and COUNT, sorting by an aggregate.
+- Exercises completed: dictionary review (Q-01 to Q-13); generator run and seed test; SQL Q1 days of cover, Q2 non-moving stock, Q3 units per category, Q4 items per category, Q5 value per category (5 of 5); Excel pivot with sum and count; baseline quiz (8 questions).
+- Code developed (files): src/data/generate_master_data.py, tests/test_generate_master_data.py, database/queries/day06_exercises.sql, SKILLS_MATRIX.md, docs/lessons/day-06.md; DATA_DICTIONARY.md, DECISIONS_LOG.md (D-035 to D-037), BUSINESS_RULES.md (BR-18 to BR-20), DAILY_STUDY_PLAN.md.
+- Tests run and result: pytest 20 passed (18 Dec 2026). day06_exercises.sql gives the expected rows for Q1 to Q5 (branch total 9111.4).
+- Problems encountered and fixes: SQLite returns a wrong label instead of an error when a column is selected without GROUP BY (Kitchen shown with the branch total 3087), and sorts by one row's value when ORDER BY names a plain column after GROUP BY. Agreed rule: write portable SQL that also runs on Oracle and SQL Server. Explanations with stacked tables confused the learner; switched to plain sentences; GROUP BY finally clicked when the same totals were built in an Excel pivot first (Rows = GROUP BY, Values = SUM or COUNT, empty Rows = no GROUP BY).
+- Git commits (hash and message): 9755ac8, 89d9e3e, 67b1b37, c91e6fa (17 Dec 2026).
+- Knowledge gaps: SUMIF and SUMIFS (forgotten); reorder point with safety stock; naive forecast and moving average; SCOR process names; GROUP BY (understood through the pivot, needs practice); join fan-out (parked); condition on the wrong column in WHERE (improving: Q1 first attempt filtered on demand instead of days of cover).
+- Next exact task: lag review, then Day 8.
+- Time spent (minutes): not recorded exactly (several sessions).
 
 ### Day 5, 7 to 12 Dec 2026
 - Topics studied: supplier to warehouse to store flow; movement ledger; two rows per transfer, in-transit stock and open transfers; master vs transaction data; SQL: SELECT, FROM, WHERE, AND, SUM, COUNT, AS, ORDER BY, DESC, CREATE TABLE, INSERT, DROP TABLE, NULL vs 0; roles of Python, pandas, SQL and SQLite; original file vs database copy; days of cover, excess units, stock value, net quantity vs net value variance.
