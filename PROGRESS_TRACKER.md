@@ -12,11 +12,11 @@ Project status and learning status are recorded separately.
 
 | Item | Value |
 |---|---|
-| Today's programme day | Days 1 to 6 done (23 Nov to 18 Dec 2026). Programme redesigned on 18 Dec 2026 (D-038). Next study day: Day 8 |
+| Today's programme day | Days 1 to 6 and Day 8 done (Day 8: 18 to 19 Dec 2026). Next study day: Day 9 |
 | Current stage | Foundation: Track P (planning and Excel), Track S (SQL), Track Y (Python from zero), plus the StockPilot build block |
-| Current gates | Phase 1 (MVP): P1, S1, Y1 (not started). Planning documents frozen until these pass (D-040) |
-| Next exact task | Day 8, first session under D-038 (docs/PROGRAMME_REDESIGN.md section 12): recall on two diagnostic SQL questions; P1 average demand and standard deviation in Excel (Chopra 12.2); S1 COUNT and AVG with GROUP BY; Y1 variables and print, written by the learner; StockPilot build: confirm the differentiators (section 7a) and walk through the master data generator |
-| Study days completed | 6 |
+| Current gates | Phase 1 (MVP): P1, S1, Y1 (in progress, none passed). Planning documents frozen until these pass (D-040) |
+| Next exact task | Day 9: recall check without notes (a new Y1 problem, a P1-style variation problem, a new WHERE question); P1 passes if the recall is independent; S1 gate on new problems (WHERE, GROUP BY, aggregates); Y1 gate retry on a new problem; start the course schedule: Kaggle Intro to SQL lessons 1 and 2, SAP End-to-End Unit 1 lesson 1, Hugging Face Agents Unit 1 first lesson |
+| Study days completed | 7 |
 | Estimate to finish | About 70 to 85 more study days at 6 hours (estimate of 18 Dec 2026; revise after two weeks) |
 | Last commit | docs: complete day 6 with sql exercises, baseline skills and lesson notes (f8a5bd3) |
 | Open errors | None in project code. The claude-mem plugin's background worker is unreachable and repeats a hook warning; unrelated to this project |
@@ -37,7 +37,7 @@ From Day 8, study days are numbered in the order they happen and record the gate
 
 | Day | Date | Gates worked on | Status | Commit | Notes |
 |---|---|---|---|---|---|
-| 8 | | P1, S1, Y1 | Not started | | First session under D-038 |
+| 8 | 18 to 19 Dec 2026 | P1, S1, Y1 | Done | see Day 8 log | First session under D-038. No gate passed; P1 gate problem solved independently (recall due Day 9). Course schedule recorded. First StockPilot report written by the learner: inventory_health_summary.sql, 6 of 6 queries match the expected results; 20 tests pass |
 
 ## Deliverable status
 
@@ -87,12 +87,13 @@ A gate passes on a new problem solved independently, explained, and recalled at 
 
 | Track | Gates passed | In progress | Next |
 |---|---|---|---|
-| P: Inventory planning and Excel | None | None | P1 |
-| S: SQL | None (SELECT, WHERE and GROUP BY with SUM shown independently in the diagnostic) | None | S1 |
-| Y: Python | None | None | Y1 |
+| P: Inventory planning and Excel | None | P1 (gate problem independent 19 Dec 2026; recall due Day 9) | P1 |
+| S: SQL | None | S1 (aggregates and GROUP BY independent; WHERE with hints; gate postponed to Day 9) | S1 |
+| Y: Python | None | Y1 (gate attempt with hints) | Y1 |
 
-StockPilot parts walked through under the interview rule: none yet. Waiting: generate_master_data.py,
-load_stock_to_sqlite.py, profile_stock.py, stock_status.py.
+StockPilot parts walked through under the interview rule: database/queries/inventory_health_summary.sql
+(19 Dec 2026, written by the learner). Waiting: generate_master_data.py, load_stock_to_sqlite.py, profile_stock.py,
+stock_status.py.
 
 ## Backlog
 
@@ -101,6 +102,86 @@ Plan ideas raised during sessions, reviewed at the weekly review (rule R10).
 | Date | Idea | Status |
 |---|---|---|
 | 18 Dec 2026 | Confirm the StockPilot differentiators (PROGRAMME_REDESIGN.md section 7a) and collect the learner's own work pain points as candidate features | Planned for Day 8 build block |
+| 19 Dec 2026 | Deepen statistics inside Phase 1: probability and the normal distribution in P2; z-scores before `NORM.S.INV` in P3 (Chopra Appendix 12A, 12B); when the normal assumption fails for slow and intermittent items (Chopra Appendix 12D; Vandeput IO 4.2); correlation and its limits in P9 | Agreed with the learner; record in DAILY_STUDY_PLAN.md and DECISIONS_LOG.md when the freeze ends |
+| 19 Dec 2026 | SAP in practice: SAP terms and transactions inside planning gates (purchase requisition, purchase order, info record, MRP run). Source: SAP Learning, *Business Processes in SAP S/4HANA Sourcing and Procurement* (free account); learner's SAP MM course material | Scheduled (see "Course schedule"); job-ad check 19 Dec 2026 found SAP or ERP in 7 of 11 usable postings |
+| 19 Dec 2026 | "AI at work" thread from now: a short weekly block, no code yet, on using AI in analysis, checking AI output, and how agents work. Source: Hugging Face AI Agents Course, Unit 1 | Scheduled (see "Course schedule") |
+| 19 Dec 2026 | Advanced agent path, corrected after the ChatGPT, Kimi and GLM reviews (replaces the six-level ladder). (A) Deterministic calculation core: planning rules tested on a hand-calculated golden dataset. (B) Tool layer: clean read-only functions with input and output schemas, structured errors, limits and an audit log from the first tool. (C) One agent with about three tools: every number comes from a tool, every recommendation cites a Rule ID, step and cost limits, an evaluation set of 20 to 30 questions; the LLM is chosen here by running two or three candidates on that set. (D) Expansion: human approval before any purchase proposal, cost and latency tracking, then MCP, retrieval or more agents only if the evaluation shows they add value. Move to the next stage only when the current stage passes its evaluation. Advanced means reliable: sourced numbers, says when data is insufficient, tested, logged, bounded. Governance rule from the learner's experience: when stock record accuracy is below a set threshold, all agent outputs are marked provisional. Courses: start with the Hugging Face AI Agents Course and SAP Learning *Business Processes in SAP S/4HANA Sourcing and Procurement*; later, when prerequisites are near: DeepLearning.AI *Agentic AI*, *MCP: Build Rich-Context AI Apps with Anthropic*, SAP *Discovering Autonomous Supply Chain Management*, SAP *Discovering AI in SAP Integrated Business Planning* (needs IBP basics) | Proposed; the learner wants an advanced agent, built gradually. Course order and timing: see "Course schedule" |
+| 19 Dec 2026 | Choose the real LLM for the agent at stage C by running two or three candidates on the evaluation set (D-022 allows the mock provider only; the mock stays for tests). Check the learner's hardware before considering a local model | Decision due at agent stage C |
+| 19 Dec 2026 | Job-market evidence pack: one session, 30 to 40 full postings, split by country, role, required versus preferred, language and experience | Proposed for near the end of Phase 1 |
+| 19 Dec 2026 | Full course schedule: every external course, its core lessons, the gate or stage that starts it and the slot in the day. Replaces the course notes in the three rows above (SAP, "AI at work", agent path) | Agreed with the learner; see "Course schedule" below |
+
+### Course schedule (agreed 19 Dec 2026)
+
+Recorded here because planning files are frozen until P1, S1 and Y1 pass (D-040). At the first session after
+they pass, this section moves to DAILY_STUDY_PLAN.md with a DECISIONS_LOG.md entry. Until then this file is the
+record; it is read at the start of every session. Hours are estimates from the course pages, not measured.
+
+**Slots.** Courses sit inside the existing 360-minute day; no extra hours.
+
+| Slot | Where in the day | Length | Used for |
+|---|---|---|---|
+| SAP slot | Last 30 minutes of the planning and Excel block | 30 min | One SAP lesson and its simulation exercise; long lessons run over two or three sessions |
+| AI slot | Last 20 minutes of the StockPilot build block | 20 min | One AI lesson |
+| SQL slot | First 20 minutes of the SQL block on the day a new S gate starts | 20 min | The Kaggle tutorial for that gate; the Kaggle exercise is that gate's extra practice |
+| Python block | At gate Y12 | Part of 90 min | Kaggle Pandas |
+| BI slot | The SQL block after S7 passes | 50 min | Power BI (stage B) |
+| Weekly review | Once | 30 min | Short overview courses |
+
+**Rules.** One course per slot at a time. A lesson counts as done only when the learner answers three recall
+questions on it at the next session. Each SAP lesson adds its SAP terms, with the Oracle equivalent where one
+exists, to that day's lesson notes. Courses never block a Phase 1 gate. "Agent path A to D" means the four agent
+steps in the backlog row above; they map to the programme stages as: A = stages C and D, B = start of stage F
+(DEL-24), C = stage F (DEL-25 to DEL-28), D = after stage F.
+
+**SAP track** (SAP Learning, free account; access shows only after login)
+
+| Order | Course | Core lessons (do) | Skip or later | Starts when | Core hours |
+|---|---|---|---|---|---|
+| 1 | Discovering Autonomous Supply Chain Management | Both units | | First weekly review | 0.5 |
+| 2 | Exploring End-to-End Business Processes in SAP (27 h 28 min in full) | Unit 1; Unit 3 (enterprise structure, master data); Unit 6 lessons on the procurement process, requisitioning, purchase orders, goods movements; Unit 7 lessons "Analyzing Demand Planning" and "Analyzing MRP"; Unit 2 (SAP AI and agents) | Unit 4 finance (Phase 2, with P20); Unit 5 HR; Unit 8 sales (optional); Unit 9 service; Unit 6 warehouse, invoices, payments (Phase 2, with P14) | Day 9 | About 6 (12 sessions) |
+| 3 | Business Processes in SAP S/4HANA Sourcing and Procurement | Navigation (Fiori, SAP GUI); delineating procurement processes; organizational units; material master data (where MRP type, reorder point and safety stock are set); purchasing info record; stock versus consumable procurement; purchase requisition; purchase order from a requisition; Running MRP; generating purchase orders automatically; analytical apps; procurement overview app | Plain procurement process, business partner, material valuation, self-service, advanced transactions, contracts, source determination, invoice automation: Phase 2, with P14 and P17 | P4 passes and course 2 core is done | About 8 (16 sessions) |
+| 4 | Exploring Planning Processes in SAP IBP (1 h 47 min, beginner): https://learning.sap.com/courses/exploring-planning-processes-in-sap-ibp | Both units | | P10 passes and course 3 core is done | 1.8 |
+| 5 | Exploring the Tools and Features in SAP IBP (about 130 min per SAP's IBP onboarding page; link to confirm on SAP Learning) | All | | After course 4 | 2.2 |
+| 6 | Discovering AI in SAP Integrated Business Planning (3 h 23 min) | Units 3 to 9 (Joule, agents, AI in demand and inventory planning, supply and exceptions) | Units 1 and 2 (strategy, ethics): optional | After course 5 | About 2.5 |
+| 7 | Inventory Management and Physical Inventory in SAP S/4HANA (free status not yet checked) | Unit 1; Unit 3 (transfers between plants); Unit 4 lesson "Checking Availability and Missing Parts"; Unit 8 (physical inventory, cycle counting); Unit 9 (analytics) | Units 2, 5, 6 (optional); Units 7 and 10 (configuration, consultant work) | Phase 2, with P22 and P23 | About 12 |
+
+Expected timing: courses 1 to 3 fill the SAP slot for most of Phase 1; courses 4 to 6 most likely start early in
+Phase 2 (estimate, depends on gate pace).
+
+**SQL, data and BI track**
+
+| Order | Course | Lesson to gate mapping | Starts when | Notes |
+|---|---|---|---|---|
+| 1 | Kaggle Intro to SQL: https://www.kaggle.com/learn/intro-to-sql | Lesson 1 (BigQuery setup) and lesson 2 (SELECT, WHERE) as warm-up on Day 9; lesson 3 (GROUP BY, HAVING, COUNT) with S1 and S2; lesson 4 (ORDER BY) with S2; lesson 6 (JOIN) with S4; lesson 5 (AS, WITH) with S5 | Day 9 | Certificate at S5. The course is marked legacy; if an exercise breaks, the same task is done on database/stockpilot.db. In the exercises, the SQL inside the Python string is what matters |
+| 2 | Kaggle Advanced SQL: https://www.kaggle.com/learn/advanced-sql | Lesson 1 (JOINs and UNIONs) with S5; lesson 2 (analytic functions) with S6; lesson 4 (efficient queries) after S7 | S5 | Lesson 3 (nested data) is BigQuery-only: done only for the certificate |
+| 3 | Kaggle Pandas: https://www.kaggle.com/learn/pandas | Lessons 1 to 4 teach Y12; lessons 5 and 6 are Y12 practice | Y12 | Certificate |
+| 4 | Microsoft Learn: Prepare data for analysis with Power BI (4 h 33 min): https://learn.microsoft.com/en-us/training/paths/prepare-data-power-bi/ | All three modules, alongside the learner's Power BI course files for DEL-09 | Stage B (S1 to S6 and P11), in the BI slot after S7 | |
+
+**AI and agent track**
+
+| Order | Course | Lessons | Starts when | Notes |
+|---|---|---|---|---|
+| 1 | Hugging Face AI Agents Course, Unit 1 (local copy: Desktop\02 Learning\Courses\HF Agents Course) | One lesson per session, with the quizzes | Day 9 | Concepts only. The hands-on lesson that builds an agent waits until Y7 (functions) passes |
+| 2 | DeepLearning.AI: Agentic AI (5 modules) | Module 1 videos and quiz | After course 1 | Module 1 code example and local setup after Y7 |
+| | | Module 2 (reflection) and its labs | Stage E | The SQL-with-reflection lab ties to Track S |
+| | | Module 3 (tool use) and its graded lab | Agent path B | |
+| | | Module 4 (evaluations, error analysis) | Agent path C | Used to design the 40-case evaluation (DEL-28) |
+| | | Module 5 (planning, multi-agent) | Agent path D | |
+| 3 | Claude Academy: Building with the Claude API | "Accessing Claude with the API", "Prompt evaluation", "Prompt engineering techniques" | Stage E | Hands-on steps need a paid API key. Whether to use one is the learner's decision at agent path C, together with the LLM choice (D-022). Claude never asks for the key |
+| | | "Tool use with Claude", "Agents and workflows" | Agent path B and C | |
+| | | "Model Context Protocol", "RAG and agentic search", "Anthropic apps" | Agent path D | "Features of Claude": optional |
+| 4 | DeepLearning.AI: MCP: Build Rich-Context AI Apps with Anthropic (1 h 58 min) | All 11 lessons | Agent path D | Free during the platform beta; check before starting |
+
+After AI courses 1 and 2 (module 1) are done, the AI slot returns to the StockPilot build until stage E.
+
+**Course progress**
+
+| Course | Status | Last lesson done | Next lesson |
+|---|---|---|---|
+| SAP: Discovering Autonomous Supply Chain Management | Not started | | Unit 1 |
+| SAP: Exploring End-to-End Business Processes in SAP | Not started | | Unit 1, lesson 1 |
+| Kaggle: Intro to SQL | Not started | | Lesson 1 |
+| Hugging Face AI Agents Course | Not started (repository cloned 19 Dec 2026) | | Unit 1, first lesson |
 
 ## Certificates
 
@@ -120,6 +201,29 @@ Links and when each is taken: DAILY_STUDY_PLAN.md, "Certificates".
 ## Session log
 
 Copy this block for each session. Newest on top.
+
+### Day 8, 18 to 19 Dec 2026
+- Topics studied: P1 demand variation (mean, standard deviation, coefficient of variation; Chopra 12.2); Y1
+  variables, arithmetic and print; S1 COUNT, SUM, AVG, MIN, MAX with and without GROUP BY, COUNT(*) against
+  COUNT(column), WHERE as a filter, comparison operators, > against >=, execution order FROM, WHERE, GROUP BY,
+  SELECT, and categories that disappear after WHERE.
+- Exercises completed: Y1 exercises 1 and 2 and the gate attempt; P1 walkthrough and gate problem; S1 predictions,
+  GROUP BY queries, WHERE ladder, WHERE with GROUP BY; StockPilot report R1 to R6 with an interview on it.
+- Code developed (files): database/queries/inventory_health_summary.sql (queries written by the learner),
+  practice/y1_stock_value.py, practice/y1_ex2.py, practice/p1_demand_variation.xlsx, docs/lessons/day-08.md.
+  Course schedule recorded in this file ("Course schedule", agreed 19 Dec 2026).
+- Tests run and result: pytest 20 passed (19 Dec 2026). inventory_health_summary.sql run with sqlite3: all six
+  results match the expected values written in the file.
+- Problems encountered and fixes: the S1 gate was set after one example and needed WHERE, which had not been
+  taught; the learner said the session felt like exams. Gate postponed; WHERE taught step by step (rule saved:
+  teach first, gate last). SQL typed straight into PowerShell without sqlite3 gave "not recognized"; fixed by the
+  learner. The report first printed nothing because each query sat on a "-- TODO:" comment line; queries moved to
+  their own lines. R6 first grouped by category (5 rows summing to 7); fixed to one row after one question.
+- Git commits (hash and message): to be added at commit.
+- Knowledge gaps: WHERE (new, used with hints); explaining > against >= in exact terms; choosing when a question
+  needs GROUP BY; Y1 written without hints.
+- Next exact task: see "Current position".
+- Time spent (minutes): not recorded exactly (two sessions).
 
 ### Programme review and redesign, 18 Dec 2026 (not a study day)
 

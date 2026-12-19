@@ -24,6 +24,32 @@ Entry format from Day 8:
 **What confused me:**
 ```
 
+## Day 8, 18 to 19 Dec 2026: gates P1, S1, Y1
+
+| Task | Gate | Level | Note |
+|---|---|---|---|
+| Y1 exercise 1: stock value of one item (practice/y1_stock_value.py) | Y1 | Independent | Variables, multiplication, print |
+| Y1 exercise 2: stock value and days of cover for two items, plus total (practice/y1_ex2.py) | Y1 | With hints | Total stock value 2205.0 |
+| Y1 gate problem | Y1 | With hints | Gate not passed |
+| P1 standard deviation walkthrough in Excel (practice/p1_demand_variation.xlsx) | P1 | With hints | Mean, standard deviation, coefficient of variation |
+| P1 explanation: which item is more variable and why it matters | P1 | With hints | |
+| P1 gate problem: supplier example | P1 | Independent | Gate passes only after the recall check at the next session |
+| S1 whole-table COUNT, SUM, AVG, MIN, MAX with predictions | S1 | Independent | Predicted 154.35, SKU0013 at 0 units, SKU0004 at 900 units before running |
+| S1 GROUP BY with aggregates by category | S1 | Independent | Self-corrected a missing COUNT; Kitchen count predicted 4, corrected to 3 |
+| S1 gate attempt, question 1 (needed WHERE) | S1 | Full solution | Gate set before WHERE was taught; gate postponed and WHERE taught step by step |
+| WHERE ladder: typed examples, fill in the blank (avg_daily_demand = 0 gives 2), > 5 gives 6 and >= 5 gives 7 | S1 | With hints | Predictions right; SKU0010 sells exactly 5.0, so > and >= differ |
+| WHERE with GROUP BY: own query on_hand_units < 100 by category | S1 | With hints | Predicted Toys 3 and that no category disappears; both right |
+| StockPilot report database/queries/inventory_health_summary.sql, R1 to R5 | S1 | With hints | Six queries written into the project file; first run printed nothing because every query sat on a comment line |
+| StockPilot report R6: fast movers for the branch | S1 | With hints | First version grouped by category (5 rows summing to 7); fixed after one question to a single row, 7 |
+| Interview: explain the report, R5 against R6, and the two zero-demand items | S1 | Accepted | Check transaction history; no history suggests a new item, history with no recent sales suggests dead stock (return to vendor or clearance); count the items to confirm the system quantity |
+
+**Recall check:** not run as a separate block in this session.
+**What I learned:** demand variation (mean, standard deviation, coefficient of variation) as the input to safety
+stock; SQL aggregates on the whole table and by category; WHERE as a filter; > against >=; a category with no
+rows left after WHERE disappears instead of showing 0; a line that starts with -- is a comment and does not run.
+**What confused me:** the S1 gate came before WHERE was taught and felt like an exam, not a lesson. WHERE was then
+taught from zero.
+
 ## Diagnostic, 18 Dec 2026 (no notes, no hints)
 
 | Task | Area | Level | Note |
